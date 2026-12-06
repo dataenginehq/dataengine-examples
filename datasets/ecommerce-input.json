@@ -1,0 +1,114 @@
+{
+  "items": [
+    {
+      "sku": "M185",
+      "title": "Wireless Mouse M185",
+      "price": 19.99,
+      "currency": "USD",
+      "rating": 4.6,
+      "url": "https://www.example.com/p/m185?utm_source=feed"
+    },
+    {
+      "sku": "M185",
+      "title": "Wireless Mouse M185",
+      "price": 19.99,
+      "currency": "USD",
+      "rating": 4.6,
+      "url": "https://www.example.com/p/m185"
+    },
+    {
+      "sku": "HUB7",
+      "title": "USB-C Hub 7-in-1",
+      "price": -5,
+      "currency": "USD",
+      "rating": 4.2,
+      "url": "https://www.example.com/p/hub7"
+    },
+    {
+      "sku": "KB2",
+      "title": "",
+      "price": 49,
+      "currency": "USD",
+      "rating": 7,
+      "url": "https://www.example.com/p/kb2"
+    },
+    {
+      "sku": "LS1",
+      "title": "Laptop Stand",
+      "price": "N/A",
+      "currency": "usd",
+      "rating": 4.8,
+      "url": "not a url"
+    },
+    {
+      "sku": "NCH",
+      "title": "Noise Cancelling Headphones",
+      "price": 129,
+      "currency": "EUR",
+      "rating": 4.4,
+      "url": "https://www.example.com/p/nch"
+    },
+    {
+      "sku": "CBL1",
+      "title": "USB-C Cable 2 m",
+      "price": 9.5,
+      "currency": "GBP",
+      "rating": 4.1,
+      "url": "https://www.example.com/p/cbl1"
+    }
+  ],
+  "dedup": true,
+  "dedupKeys": [
+    "sku"
+  ],
+  "keep": "most_complete",
+  "requiredFields": [
+    "title",
+    "price",
+    "url"
+  ],
+  "fieldTypes": {
+    "price": "number",
+    "rating": "number",
+    "url": "url"
+  },
+  "numericRanges": {
+    "price": {
+      "min": 0
+    },
+    "rating": {
+      "min": 0,
+      "max": 5
+    }
+  },
+  "jsonSchema": {
+    "type": "object",
+    "required": [
+      "sku"
+    ],
+    "properties": {
+      "sku": {
+        "type": "string",
+        "minLength": 1
+      },
+      "currency": {
+        "enum": [
+          "USD",
+          "EUR",
+          "GBP"
+        ]
+      }
+    }
+  },
+  "rejectOn": [
+    "missing_required",
+    "schema_violation",
+    "invalid_type",
+    "out_of_range",
+    "invalid_url",
+    "row_too_large",
+    "row_not_object"
+  ],
+  "minQualityScore": 60,
+  "outputMode": "clean"
+}
