@@ -1,0 +1,65 @@
+# DataEngine examples
+
+Ready-to-run inputs for two Apify Actors by DataEngine. Copy a JSON file into the Actor's input (JSON tab in Apify Console) or send it as the request body to the Apify API.
+
+This repository contains documentation and example inputs only. It does not contain the Actors' source code.
+
+## Dataset Quality Gate
+
+Deduplicate, normalize and validate scraped data. You get clean rows, rejected rows with reasons, and a 0–100 quality score with a PASS/FAIL gate.
+
+| File | What it shows | Result (Dec 2026) | Run it |
+| --- | --- | --- | --- |
+| `datasets/lead-list-input.json` | Lead list: duplicate company by website (tracking parameters ignored), required e-mail, US phone validation | 5 rows → 3 clean, score 81.8, gate PASS | [Open example](https://apify.com/dataengine/dataset-quality-gate/examples/deduplicate-and-validate-a-lead-list) |
+| `datasets/ecommerce-input.json` | Product feed: duplicate SKU, required title/price/URL, price ≥ 0, rating 0–5, JSON Schema for currency | 7 rows → 3 clean, gate PASS | [Open example](https://apify.com/dataengine/dataset-quality-gate/examples/validate-an-e-commerce-product-dataset) |
+
+Actor page: https://apify.com/dataengine/dataset-quality-gate
+
+## AI Crash Simulator
+
+Static analysis and deterministic fault simulation for exported n8n workflows. Nothing from the workflow is executed: no HTTP requests, no AI calls, no Code nodes.
+
+| File | What it shows | Result (Dec 2026) | Run it |
+| --- | --- | --- | --- |
+| `n8n/order-workflow-input.json` | 6-node order flow: webhook, two identical POSTs with retryOnFail, AI Agent, IF that loops back; 4 failure scenarios and a $0.35 budget | risk critical; duplicate-write, retry-write, loop and missing-error-branch findings; budget exceeded in 2 scenarios; Basic tier | [Open example](https://apify.com/dataengine/ai-crash-simulator/examples/find-retry-loops-and-duplicate-writes-in-n8n) |
+
+Actor page: https://apify.com/dataengine/ai-crash-simulator
+
+The simulator models selected n8n behavior; it is not an n8n runtime. Expressions, Code nodes and real provider responses are not evaluated, so a clean report is not proof that a workflow is safe.
+
+## Use from n8n
+
+1. Apify node → **Run an Actor and get dataset**, Actor `dataengine/dataset-quality-gate`, your scraper's dataset ID in `datasetIds`.
+2. IF node → the run's `OUTPUT.gate` equals `pass`.
+3. True branch: import the clean rows. False branch: alert with `OUTPUT.topIssues`.
+
+## Use from the Apify API
+
+```bash
+curl -X POST "https://api.apify.com/v2/acts/dataengine~dataset-quality-gate/runs" \
+  -H "Authorization: Bearer $APIFY_TOKEN" \
+  -H "Content-Type: application/json" \
+  -d @datasets/lead-list-input.json
+```
+
+Use `dataengine~ai-crash-simulator` and `n8n/order-workflow-input.json` for the simulator. `$APIFY_TOKEN` is your own token from Apify Console; never commit it.
+
+## Use from AI agents (MCP)
+
+Add the Apify MCP server with both Actors:
+
+```
+https://mcp.apify.com/?tools=dataengine/dataset-quality-gate,dataengine/ai-crash-simulator
+```
+
+## Pricing
+
+Both Actors use pay-per-event pricing; current prices and plan discounts are on each Actor's Pricing tab in Apify Store.
+
+## License
+
+The examples and documentation in this repository are MIT-licensed. The Actors themselves are commercial products on Apify.
+
+## Feedback
+
+Open an issue in this repository or on the Actor's Issues tab in Apify Store.
