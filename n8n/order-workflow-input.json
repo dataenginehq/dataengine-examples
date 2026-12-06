@@ -1,0 +1,166 @@
+{
+  "workflow": {
+    "name": "New order: create, enrich with AI, notify",
+    "nodes": [
+      {
+        "name": "Webhook",
+        "type": "n8n-nodes-base.webhook",
+        "typeVersion": 2,
+        "parameters": {
+          "httpMethod": "POST",
+          "path": "new-order"
+        }
+      },
+      {
+        "name": "Create order",
+        "type": "n8n-nodes-base.httpRequest",
+        "typeVersion": 4.2,
+        "retryOnFail": true,
+        "maxTries": 3,
+        "waitBetweenTries": 1000,
+        "parameters": {
+          "method": "POST",
+          "url": "https://api.example.com/orders",
+          "options": {
+            "timeout": 10000
+          }
+        }
+      },
+      {
+        "name": "Create order again",
+        "type": "n8n-nodes-base.httpRequest",
+        "typeVersion": 4.2,
+        "retryOnFail": true,
+        "maxTries": 3,
+        "waitBetweenTries": 1000,
+        "parameters": {
+          "method": "POST",
+          "url": "https://api.example.com/orders",
+          "options": {
+            "timeout": 10000
+          }
+        }
+      },
+      {
+        "name": "AI Agent",
+        "type": "@n8n/n8n-nodes-langchain.agent",
+        "typeVersion": 1.7,
+        "parameters": {}
+      },
+      {
+        "name": "IF approved",
+        "type": "n8n-nodes-base.if",
+        "typeVersion": 2,
+        "parameters": {}
+      },
+      {
+        "name": "Notify team",
+        "type": "n8n-nodes-base.httpRequest",
+        "typeVersion": 4.2,
+        "parameters": {
+          "method": "POST",
+          "url": "https://hooks.example.com/notify",
+          "options": {
+            "timeout": 5000
+          }
+        }
+      }
+    ],
+    "connections": {
+      "Webhook": {
+        "main": [
+          [
+            {
+              "node": "Create order",
+              "type": "main",
+              "index": 0
+            }
+          ]
+        ]
+      },
+      "Create order": {
+        "main": [
+          [
+            {
+              "node": "Create order again",
+              "type": "main",
+              "index": 0
+            }
+          ]
+        ]
+      },
+      "Create order again": {
+        "main": [
+          [
+            {
+              "node": "AI Agent",
+              "type": "main",
+              "index": 0
+            }
+          ]
+        ]
+      },
+      "AI Agent": {
+        "main": [
+          [
+            {
+              "node": "IF approved",
+              "type": "main",
+              "index": 0
+            }
+          ]
+        ]
+      },
+      "IF approved": {
+        "main": [
+          [
+            {
+              "node": "Notify team",
+              "type": "main",
+              "index": 0
+            }
+          ],
+          [
+            {
+              "node": "Create order",
+              "type": "main",
+              "index": 0
+            }
+          ]
+        ]
+      }
+    }
+  },
+  "pricing": {
+    "usd_per_attempt": {
+      "n2": "0.08",
+      "n3": "0.08",
+      "n4": "0.05",
+      "n6": "0.01"
+    },
+    "budget_usd": "0.35"
+  },
+  "scenarios": [
+    {
+      "fault": "repeated_webhook",
+      "entry": "n1"
+    },
+    {
+      "fault": "http_503",
+      "entry": "n1",
+      "target": "n2"
+    },
+    {
+      "fault": "api_timeout",
+      "entry": "n1",
+      "target": "n3"
+    },
+    {
+      "fault": "potential_infinite_loop",
+      "entry": "n1",
+      "branch_outputs": {
+        "n5": 1
+      }
+    }
+  ]
+}
