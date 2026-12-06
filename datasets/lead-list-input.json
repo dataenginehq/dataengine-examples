@@ -1,0 +1,57 @@
+{
+  "items": [
+    {
+      "company": "Acme Bakery",
+      "website": "https://acme-bakery.example.com/?utm_source=maps",
+      "email": "INFO@acme-bakery.example.com",
+      "phone": "+1 415 555 0101",
+      "city": "San Francisco"
+    },
+    {
+      "company": "Acme Bakery",
+      "website": "https://acme-bakery.example.com/",
+      "email": "info@acme-bakery.example.com",
+      "phone": "",
+      "city": "San Francisco"
+    },
+    {
+      "company": "Blue Fern Studio",
+      "website": "https://bluefern.example.com",
+      "email": "hello@bluefern",
+      "phone": "555-0199",
+      "city": "Austin"
+    },
+    {
+      "company": "Northwind Tools",
+      "website": "https://northwind.example.com",
+      "email": "",
+      "phone": "+1 512 555 0144",
+      "city": "Austin"
+    },
+    {
+      "company": "Harbor Dental",
+      "website": "https://harbordental.example.com",
+      "email": "contact@harbordental.example.com",
+      "phone": "+1 206 555 0123",
+      "city": "Seattle"
+    }
+  ],
+  "dedup": true,
+  "dedupKeys": [
+    "website"
+  ],
+  "keep": "most_complete",
+  "mergeDuplicates": true,
+  "normalize": true,
+  "defaultCountry": "US",
+  "requiredFields": [
+    "email"
+  ],
+  "fieldTypes": {
+    "email": "email",
+    "phone": "phone",
+    "website": "url"
+  },
+  "minQualityScore": 70,
+  "failRunOnGateFail": false
+}
