@@ -6,6 +6,8 @@ This repository contains documentation and example inputs only. It does not cont
 
 ## Dataset Quality Gate
 
+> **Temporarily under maintenance.** A fix for a rare double-charge issue after a platform restart is being tested. Please don't start new paid runs until this notice is removed. The AI Crash Simulator examples below are not affected.
+
 Deduplicate, normalize and validate scraped data. You get clean rows, rejected rows with reasons, and a 0–100 quality score with a PASS/FAIL gate.
 
 | File | What it shows | Result (Dec 2026) | Run it |
@@ -32,6 +34,8 @@ The simulator models selected n8n behavior; it is not an n8n runtime. Expression
 The order workflow above is the example used in [Testing an n8n workflow for HTTP 503, timeouts, retries and repeated webhooks](https://dataenginehq.github.io/resources/testing-n8n-workflows-for-failure.html). The guide explains each failure and its fix and includes a small mock API for reproducing them locally; it works without any DataEngine tool.
 
 ## Use from n8n
+
+*(Dataset Quality Gate is temporarily under maintenance; see above.)*
 
 1. Apify node → **Run an Actor and get dataset**, Actor `dataengine/dataset-quality-gate`, your scraper's dataset ID in `datasetIds`.
 2. IF node → the run's `OUTPUT.gate` equals `pass`.
