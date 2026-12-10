@@ -27,6 +27,10 @@ Actor page: https://apify.com/dataengine/ai-crash-simulator
 
 The simulator models selected n8n behavior; it is not an n8n runtime. Expressions, Code nodes and real provider responses are not evaluated, so a clean report is not proof that a workflow is safe.
 
+## Guide: testing n8n workflows for failure
+
+The order workflow above is the example used in [Testing an n8n workflow for HTTP 503, timeouts, retries and repeated webhooks](https://dataenginehq.github.io/resources/testing-n8n-workflows-for-failure.html). The guide explains each failure and its fix and includes a small mock API for reproducing them locally; it works without any DataEngine tool.
+
 ## Use from n8n
 
 1. Apify node → **Run an Actor and get dataset**, Actor `dataengine/dataset-quality-gate`, your scraper's dataset ID in `datasetIds`.
