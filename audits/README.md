@@ -2,11 +2,9 @@
 
 | Product | Use | Price for a completed eligible audit |
 | --- | --- | --- |
-| Supplier Margin Impact | Compare old and new supplier quotes, normalize pack costs and rank projected SKU profit losses | $2.00 |
-| RAG Release Verification | Compare ranked retrieval hits to judged expected documents and catch stale versions before release | $1.50 |
-| Demand vs Sell-through Monitor | Flag categories where search interest rises faster than unit sales | $2.00 |
-
-[Supplier Margin Impact in Apify Store](https://apify.com/dataengine/supplier-margin-impact). The other two Actors are staged for release. Their example files and saved reports are available below.
+| [Supplier Margin Impact](https://apify.com/dataengine/supplier-margin-impact) | Compare old and new supplier quotes, normalize pack costs and rank projected SKU profit losses | $2.00 |
+| [RAG Release Verification](https://apify.com/dataengine/rag-release-verification) | Compare ranked retrieval hits to judged expected documents and catch stale versions before release | $1.50 |
+| [Demand vs Sell-through Monitor](https://apify.com/dataengine/demand-sell-through-monitor) | Flag categories where search interest rises faster than unit sales | $2.00 |
 
 ## Synthetic reports
 
