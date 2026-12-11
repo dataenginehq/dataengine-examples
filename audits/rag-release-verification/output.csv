@@ -1,0 +1,3 @@
+﻿query_id,verdict,recall_at_k,precision_at_k,mrr_at_k,stale_hits,stale_documents,missing_expected,duplicate_hits,issues,baseline_verdict,baseline_recall_at_k,baseline_precision_at_k,baseline_mrr_at_k,recall_delta,precision_delta,mrr_delta
+refund-window,FAIL,0.0,0.0,0.0,1,"[{""document_id"":""refund-policy"",""expected_version"":""v2"",""retrieved_version"":""v1"",""rank"":1}]","[""refund-policy""]",0,"[""STALE_LIMIT"",""BELOW_RECALL_AT_K""]",PASS,1.0,0.3333333333333333,1.0,-1.0,-0.3333333333333333,-1.0
+shipping,PASS,1.0,0.3333333333333333,1.0,0,[],[],0,[],PASS,1.0,0.3333333333333333,1.0,0.0,0.0,0.0

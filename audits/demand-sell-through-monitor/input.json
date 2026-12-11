@@ -1,0 +1,9 @@
+{
+  "trendCsv": "Category: All categories\n\nWeek,Air filters: (United States),Hoses: (United States)\n2026-11-02,40,30\n2026-11-09,60,33\n",
+  "salesCsv": "category,period,units_sold\nFilters,2026-11-02,100\nFilters,2026-11-09,85\nHoses,2026-11-02,50\nHoses,2026-11-09,58\n",
+  "granularity": "week",
+  "categoryMap": {
+    "Air filters: (United States)": "Filters",
+    "Hoses: (United States)": "Hoses"
+  }
+}

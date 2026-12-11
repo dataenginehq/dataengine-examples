@@ -1,0 +1,7 @@
+﻿sku,supplier_sku,currency,status,flags,units_sold,net_sell_price,current_unit_cost,new_unit_cost,old_margin_percent,new_margin_percent,unit_cost_delta,old_gross_profit,new_gross_profit,gross_profit_delta,loss_at_prior_volume,recommended_net_price,supplier_change
+FILTER-01,VENDOR-100,USD,matched,cost_increased,400,20.000000,8.000000,9.500000,60.0000,52.5000,1.500000,4800.000000,4200.000000,-600.000000,600.000000,20.000000,present_in_both
+VALVE-02,VALVE-02,USD,matched,cost_increased,20,40.000000,16.000000,24.000000,60.0000,40.0000,8.000000,480.000000,320.000000,-160.000000,160.000000,40.000000,present_in_both
+,NEW-06,USD,outside_catalog,,,,,,,,,,,,,,added
+DUPLICATE-05,DUPLICATE-05,USD,duplicate_supplier_sku,,,,,,,,,,,,,,ambiguous
+GASKET-03,GASKET-03,USD,currency_mismatch,,,,,,,,,,,,,,present_in_both
+MISSING-04,MISSING-04,USD,no_supplier_match,,,,,,,,,,,,,,removed

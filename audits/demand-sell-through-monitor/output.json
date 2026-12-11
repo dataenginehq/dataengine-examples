@@ -1,0 +1,44 @@
+{
+  "summary": {
+    "demo": false,
+    "granularity": "week",
+    "categories_compared": 2,
+    "categories": 2,
+    "priority_categories": 1,
+    "previous_window": [
+      "2026-11-02",
+      "2026-11-02"
+    ],
+    "current_window": [
+      "2026-11-09",
+      "2026-11-09"
+    ]
+  },
+  "rows": [
+    {
+      "category": "Filters",
+      "previous_interest_avg": "40.000000",
+      "current_interest_avg": "60.000000",
+      "previous_units_sold": 100,
+      "current_units_sold": 85,
+      "status": "priority",
+      "interest_change_pct": "50.0000",
+      "sales_change_pct": "-15.0000",
+      "gap_percentage_points": "65.0000",
+      "divergence": "interest_ahead_of_sales",
+      "priority_rank": 1
+    },
+    {
+      "category": "Hoses",
+      "previous_interest_avg": "30.000000",
+      "current_interest_avg": "33.000000",
+      "previous_units_sold": 50,
+      "current_units_sold": 58,
+      "status": "monitor",
+      "interest_change_pct": "10.0000",
+      "sales_change_pct": "16.0000",
+      "gap_percentage_points": "-6.0000",
+      "divergence": "within_threshold"
+    }
+  ]
+}

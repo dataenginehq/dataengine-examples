@@ -1,0 +1,5 @@
+{
+  "catalogCsv": "sku,currency,net_sell_price,current_unit_cost,units_sold,supplier_sku\nFILTER-01,USD,20,8,400,VENDOR-100\nVALVE-02,USD,40,16,20,\nGASKET-03,USD,8,4,100,\nMISSING-04,USD,15,5,60,\nDUPLICATE-05,USD,15,5,30,\n",
+  "supplierCsv": "sku,currency,pack_cost,pack_units,extra_unit_cost\nVENDOR-100,USD,108,12,0.50\nVALVE-02,USD,24,1,0\nGASKET-03,EUR,5,1,0\nDUPLICATE-05,USD,6,1,0\nDUPLICATE-05,USD,7,1,0\nNEW-06,USD,12,2,0\n",
+  "previousSupplierCsv": "sku,currency,pack_cost,pack_units,extra_unit_cost\nVENDOR-100,USD,96,12,0\nVALVE-02,USD,16,1,0\nGASKET-03,USD,4,1,0\nMISSING-04,USD,5,1,0\nDUPLICATE-05,USD,5,1,0\n"
+}

@@ -1,8 +1,12 @@
 # DataEngine examples
 
-Ready-to-run inputs for two Apify Actors by DataEngine. Copy a JSON file into the Actor's input (JSON tab in Apify Console) or send it as the request body to the Apify API.
+Ready-to-run inputs for DataEngine's Apify Actors. Copy a JSON file into the Actor's input (JSON tab in Apify Console) or send it as the request body to the Apify API.
 
 This repository contains documentation and example inputs only. It does not contain the Actors' source code.
+
+## Commercial audits
+
+[Supplier Margin Impact, RAG Release Verification, and Demand vs Sell-through Monitor](audits/) include synthetic reports, free demos, API and n8n examples, and instructions for confidential inputs.
 
 ## Dataset Quality Gate
 
@@ -62,7 +66,7 @@ https://mcp.apify.com/?tools=dataengine/dataset-quality-gate,dataengine/ai-crash
 
 ## Pricing
 
-Both Actors use pay-per-event pricing; current prices and plan discounts are on each Actor's Pricing tab in Apify Store.
+The Actors use pay-per-event pricing. See each Actor's Pricing tab in Apify Store for current prices and plan discounts.
 
 ## License
 

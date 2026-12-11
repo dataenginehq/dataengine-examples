@@ -1,0 +1,100 @@
+{
+  "summary": {
+    "demo": false,
+    "sales_period_days": 30,
+    "margin_floor_percent": 20,
+    "catalog_unique_skus": 5,
+    "supplier_unique_skus": 5,
+    "supplier_sku_presence_checked": true,
+    "supplier_change_counts": {
+      "added": 1,
+      "ambiguous": 1,
+      "present_in_both": 3,
+      "removed": 1
+    },
+    "status_counts": {
+      "currency_mismatch": 1,
+      "duplicate_supplier_sku": 1,
+      "matched": 2,
+      "no_supplier_match": 1,
+      "outside_catalog": 1
+    },
+    "gross_profit_impact_by_currency": {
+      "USD": {
+        "net": "-760.000000",
+        "loss": "760.000000",
+        "gain": "0.000000"
+      }
+    }
+  },
+  "rows": [
+    {
+      "sku": "FILTER-01",
+      "supplier_sku": "VENDOR-100",
+      "currency": "USD",
+      "supplier_change": "present_in_both",
+      "status": "matched",
+      "flags": "cost_increased",
+      "units_sold": 400,
+      "net_sell_price": "20.000000",
+      "current_unit_cost": "8.000000",
+      "new_unit_cost": "9.500000",
+      "old_margin_percent": "60.0000",
+      "new_margin_percent": "52.5000",
+      "gross_profit_delta": "-600.000000",
+      "loss_at_prior_volume": "600.000000",
+      "unit_cost_delta": "1.500000",
+      "old_gross_profit": "4800.000000",
+      "new_gross_profit": "4200.000000",
+      "recommended_net_price": "20.000000"
+    },
+    {
+      "sku": "VALVE-02",
+      "supplier_sku": "VALVE-02",
+      "currency": "USD",
+      "supplier_change": "present_in_both",
+      "status": "matched",
+      "flags": "cost_increased",
+      "units_sold": 20,
+      "net_sell_price": "40.000000",
+      "current_unit_cost": "16.000000",
+      "new_unit_cost": "24.000000",
+      "old_margin_percent": "60.0000",
+      "new_margin_percent": "40.0000",
+      "gross_profit_delta": "-160.000000",
+      "loss_at_prior_volume": "160.000000",
+      "unit_cost_delta": "8.000000",
+      "old_gross_profit": "480.000000",
+      "new_gross_profit": "320.000000",
+      "recommended_net_price": "40.000000"
+    },
+    {
+      "sku": "",
+      "supplier_sku": "NEW-06",
+      "currency": "USD",
+      "status": "outside_catalog",
+      "supplier_change": "added"
+    },
+    {
+      "sku": "DUPLICATE-05",
+      "supplier_sku": "DUPLICATE-05",
+      "currency": "USD",
+      "supplier_change": "ambiguous",
+      "status": "duplicate_supplier_sku"
+    },
+    {
+      "sku": "GASKET-03",
+      "supplier_sku": "GASKET-03",
+      "currency": "USD",
+      "supplier_change": "present_in_both",
+      "status": "currency_mismatch"
+    },
+    {
+      "sku": "MISSING-04",
+      "supplier_sku": "MISSING-04",
+      "currency": "USD",
+      "supplier_change": "removed",
+      "status": "no_supplier_match"
+    }
+  ]
+}

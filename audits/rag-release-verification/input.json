@@ -1,0 +1,65 @@
+{
+  "topK": 3,
+  "queries": [
+    {
+      "id": "refund-window",
+      "judgmentsComplete": true,
+      "expected": [
+        {
+          "documentId": "refund-policy",
+          "version": "v2"
+        }
+      ]
+    },
+    {
+      "id": "shipping",
+      "judgmentsComplete": true,
+      "expected": [
+        {
+          "documentId": "shipping-policy",
+          "version": "v1"
+        }
+      ]
+    }
+  ],
+  "current": [
+    {
+      "id": "refund-window",
+      "hits": [
+        {
+          "documentId": "refund-policy",
+          "version": "v1"
+        }
+      ]
+    },
+    {
+      "id": "shipping",
+      "hits": [
+        {
+          "documentId": "shipping-policy",
+          "version": "v1"
+        }
+      ]
+    }
+  ],
+  "baseline": [
+    {
+      "id": "refund-window",
+      "hits": [
+        {
+          "documentId": "refund-policy",
+          "version": "v2"
+        }
+      ]
+    },
+    {
+      "id": "shipping",
+      "hits": [
+        {
+          "documentId": "shipping-policy",
+          "version": "v1"
+        }
+      ]
+    }
+  ]
+}
