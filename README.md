@@ -8,6 +8,8 @@ This repository contains documentation and example inputs only. It does not cont
 
 [Supplier Margin Impact, RAG Release Verification, and Demand vs Sell-through Monitor](audits/) include synthetic reports, free demos, API and n8n examples, and instructions for confidential inputs.
 
+[Four checks before changing automation, retrieval or pricing](https://dataenginehq.github.io/resources/four-checks-before-a-change.html) shows how to interpret each saved example and what to review before acting on the result.
+
 ## Dataset Quality Gate
 
 > **Temporarily under maintenance.** A fix for a rare double-charge issue after a platform restart is being tested. Please don't start new paid runs until this notice is removed. The AI Crash Simulator examples below are not affected.
