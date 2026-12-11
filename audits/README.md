@@ -58,4 +58,4 @@ In n8n, store the bearer token in a Header Auth credential and use an HTTP Reque
 
 In the account that owns the runs, set **General resource access → Restricted** in **Apify Console → Settings → Login & Privacy** (or **Security & Privacy** in an organization) before submitting confidential data. Keep **Share run data with developers** off for sensitive runs. Including a run link in an Actor issue shares its input and output with the developer. Use synthetic reproductions for support and keep report links out of public channels.
 
-[Apify resource access](https://docs.apify.com/account/collaboration/general-resource-access) · [Apify API](https://docs.apify.com/api/v2/actor-runs-post) · [n8n HTTP Request node](https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.httprequest/)
+[Apify resource access](https://docs.apify.com/account/collaboration/general-resource-access) · [Apify API](https://docs.apify.com/api/v2/actors-runs-post) · [n8n HTTP Request node](https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.httprequest/)
