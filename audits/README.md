@@ -6,6 +6,8 @@
 | RAG Release Verification | Compare ranked retrieval hits to judged expected documents and catch stale versions before release | $1.50 |
 | Demand vs Sell-through Monitor | Flag categories where search interest rises faster than unit sales | $2.00 |
 
+[Supplier Margin Impact in Apify Store](https://apify.com/dataengine/supplier-margin-impact). The other two Actors are staged for release. Their example files and saved reports are available below.
+
 ## Synthetic reports
 
 The built-in demo uses an empty JSON object and has no event charge. The static reports use fictional inputs. Running the full sample input follows the paid audit path.
