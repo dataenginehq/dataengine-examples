@@ -27,3 +27,5 @@ The synthetic demo has no delivery fee. Live pricing is $0.20 per successful che
 ## Use from n8n
 
 Import n8n.json and select a Header Auth credential containing your Apify Bearer token on each HTTP Request node. The workflow starts in manual demo mode. When scheduling live runs, serialize each source and save checkpoints only after successful downstream delivery. Set a credential in n8n rather than putting a token in exported workflow JSON.
+
+[Walk through partial success, replay and checkpoint updates](checkpoint-replay.md) before enabling the workflow schedule.
