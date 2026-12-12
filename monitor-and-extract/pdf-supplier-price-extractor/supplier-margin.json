@@ -1,0 +1,14 @@
+[
+  {
+    "sku": "000000",
+    "currency": "EUR",
+    "pack_cost": "12.50",
+    "pack_units": 5
+  },
+  {
+    "sku": "000001",
+    "currency": "EUR",
+    "pack_cost": "12.50",
+    "pack_units": 5
+  }
+]

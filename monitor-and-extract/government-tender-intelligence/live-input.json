@@ -1,0 +1,14 @@
+{
+  "countries": [
+    "DEU",
+    "FRA"
+  ],
+  "cpv": [
+    "72000000"
+  ],
+  "keywords": [
+    "software"
+  ],
+  "daysBack": 7,
+  "maxPages": 10
+}

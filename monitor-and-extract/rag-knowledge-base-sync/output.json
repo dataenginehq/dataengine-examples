@@ -1,0 +1,31 @@
+{
+  "demo": true,
+  "complete": true,
+  "visited": 1,
+  "errors": [],
+  "upserts": 1,
+  "deletes": 1,
+  "documents": [
+    {
+      "documentId": "1cac6f9442d954a82bb0be6c06d1518451239883140321aa25759aa519037646",
+      "version": "bdc1a41e2622cb28c88956cd5e95e35a647ccd9df016ed7ff57c4bb4d00956d7",
+      "url": "https://docs.example.com/refunds"
+    }
+  ],
+  "state": {
+    "scope": "1cac6f9442d954a82bb0be6c06d1518451239883140321aa25759aa519037646",
+    "pages": {
+      "https://docs.example.com/refunds": {
+        "version": "bdc1a41e2622cb28c88956cd5e95e35a647ccd9df016ed7ff57c4bb4d00956d7",
+        "chunks": [
+          "bc44be71572846f3ad401bd256cc0b0636607ebe35d9fc76340e38fcceab80e7",
+          "2a21bd3071a6ba3b616f1ba3f151884dcf0cca91a7e90ecbab4e293e144dd646"
+        ],
+        "raw": "60f1d5bf7bda246960ff6efb84b4130df39c2358b05b02d7a91d003c17f34753",
+        "links": [],
+        "etag": "",
+        "missing": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,18 @@
+[
+  {
+    "operation": "upsert",
+    "change": "updated",
+    "chunkId": "2a21bd3071a6ba3b616f1ba3f151884dcf0cca91a7e90ecbab4e293e144dd646",
+    "documentId": "1cac6f9442d954a82bb0be6c06d1518451239883140321aa25759aa519037646",
+    "contentHash": "db7b63037ec4db43340353a3d449509afe30a6b8bede047a0761d4fcdca73e45",
+    "text": "Return items within 30 days.",
+    "url": "https://docs.example.com/refunds"
+  },
+  {
+    "operation": "delete",
+    "chunkId": "c2ef2244195dc87a0cae87ac3305f5ad50ae567359fa706befc7d538310854a0",
+    "documentId": "1cac6f9442d954a82bb0be6c06d1518451239883140321aa25759aa519037646",
+    "url": "https://docs.example.com/refunds",
+    "reason": "chunk_replaced"
+  }
+]

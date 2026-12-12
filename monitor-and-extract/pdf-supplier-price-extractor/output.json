@@ -1,0 +1,76 @@
+{
+  "rows": [
+    {
+      "sku": "000000",
+      "name": "Filter cartridge 0",
+      "price": "12.50",
+      "currency": "EUR",
+      "priceBasis": "pack",
+      "pack_units": 5,
+      "pack_cost": "12.50",
+      "unit_cost": "2.5",
+      "issues": [],
+      "page": 1,
+      "table": 1,
+      "sourceRow": 2,
+      "sourceCells": [
+        "000000",
+        "Filter cartridge 0",
+        "12.50",
+        "5",
+        "EUR"
+      ],
+      "status": "accepted"
+    },
+    {
+      "sku": "000001",
+      "name": "Filter cartridge 1",
+      "price": "12.50",
+      "currency": "EUR",
+      "priceBasis": "pack",
+      "pack_units": 5,
+      "pack_cost": "12.50",
+      "unit_cost": "2.5",
+      "issues": [],
+      "page": 1,
+      "table": 1,
+      "sourceRow": 3,
+      "sourceCells": [
+        "000001",
+        "Filter cartridge 1",
+        "12.50",
+        "5",
+        "EUR"
+      ],
+      "status": "accepted"
+    },
+    {
+      "sku": "000002",
+      "name": "Filter cartridge 2",
+      "price": null,
+      "currency": "EUR",
+      "priceBasis": "pack",
+      "pack_units": 5,
+      "pack_cost": null,
+      "unit_cost": null,
+      "issues": [
+        "missing_or_ambiguous_price"
+      ],
+      "page": 1,
+      "table": 1,
+      "sourceRow": 4,
+      "sourceCells": [
+        "000002",
+        "Filter cartridge 2",
+        "1,250",
+        "5",
+        "EUR"
+      ],
+      "status": "review"
+    }
+  ],
+  "pageNotes": [],
+  "demo": true,
+  "accepted": 2,
+  "review": 1
+}

@@ -10,6 +10,12 @@ This repository contains documentation and example inputs only. It does not cont
 
 [Four checks before changing automation, retrieval or pricing](https://dataenginehq.github.io/resources/four-checks-before-a-change.html) shows how to interpret each saved example and what to review before acting on the result.
 
+## Monitor changes and prepare inputs
+
+- [Government Tender Intelligence](monitor-and-extract/government-tender-intelligence/) — synthetic demo, saved output and importable n8n workflow.
+- [PDF Supplier Price List Extractor preview](monitor-and-extract/pdf-supplier-price-extractor/) — synthetic sample and importable n8n workflow for the upcoming release.
+- [RAG Knowledge Base Auto Sync](monitor-and-extract/rag-knowledge-base-sync/) — synthetic demo, saved output and importable n8n workflow.
+
 ## Dataset Quality Gate
 
 > **Temporarily under maintenance.** A fix for a rare double-charge issue after a platform restart is being tested. Please don't start new paid runs until this notice is removed. The AI Crash Simulator examples below are not affected.

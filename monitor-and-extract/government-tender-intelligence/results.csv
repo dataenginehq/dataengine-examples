@@ -1,0 +1,2 @@
+﻿tenderId,publicationNumber,title,buyers,buyerCountries,category,countries,cpv,budget,currency,deadlineDates,published,sourceUrl,attribution,score,scoreReasons,change
+1-2099,1-2099,Fictional software support tender,"[""Example City""]",[],"[""services""]","[""DEU""]","[""72260000""]",25000,EUR,"[""2099-04-01""]",2099-03-01,,"© European Union, TED",100,"[""Title 1/1, description 0/1"", ""Matches TED CPV filter"", ""Matches TED place-of-performance filter""]",new

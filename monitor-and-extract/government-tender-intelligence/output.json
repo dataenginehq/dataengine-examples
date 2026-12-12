@@ -1,0 +1,53 @@
+{
+  "demo": true,
+  "complete": true,
+  "scanned": 1,
+  "rows": [
+    {
+      "tenderId": "1-2099",
+      "publicationNumber": "1-2099",
+      "title": "Fictional software support tender",
+      "buyers": [
+        "Example City"
+      ],
+      "buyerCountries": [],
+      "category": [
+        "services"
+      ],
+      "countries": [
+        "DEU"
+      ],
+      "cpv": [
+        "72260000"
+      ],
+      "budget": "25000",
+      "currency": "EUR",
+      "deadlineDates": [
+        "2099-04-01"
+      ],
+      "published": "2099-03-01",
+      "sourceUrl": null,
+      "attribution": "© European Union, TED",
+      "score": 100,
+      "scoreReasons": [
+        "Title 1/1, description 0/1",
+        "Matches TED CPV filter",
+        "Matches TED place-of-performance filter"
+      ],
+      "change": "new"
+    }
+  ],
+  "state": {
+    "aliases": {
+      "1-2099": "1-2099"
+    },
+    "notices": {
+      "1-2099": [
+        "6b3d7118580f2d4db9a2d5f4d3e8255531772fecc22d2cdec29cb64f782624f0",
+        "2099-03-01",
+        1
+      ]
+    },
+    "scope": "83e41c9359012cdc3d0009a4f98af9cff0d55bd2aed6af092165ab020ab35ff4"
+  }
+}
