@@ -1,5 +1,7 @@
 # DataEngine examples
 
+[Find a workflow for your use case](https://dataenginehq.github.io/resources/dataengine-workflows.html) and see the corresponding synthetic example, Store link and partner contact.
+
 Ready-to-run inputs for DataEngine's Apify Actors. Copy a JSON file into the Actor's input (JSON tab in Apify Console) or send it as the request body to the Apify API.
 
 This repository contains documentation and example inputs only. It does not contain the Actors' source code.
