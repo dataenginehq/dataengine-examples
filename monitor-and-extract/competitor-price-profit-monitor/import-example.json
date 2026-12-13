@@ -1,0 +1,14 @@
+{
+  "demo": false,
+  "authorized": true,
+  "pricesExcludeTax": true,
+  "products": [{
+    "unitCost": "12.50",
+    "costCurrency": "EUR",
+    "unitsSold": 100,
+    "own": {"url": "https://example.com/own", "platform": "import", "offer": {"price": "27.50", "currency": "EUR", "gtin": "036000291452", "variant": "Standard", "packUnits": 1, "available": true}},
+    "competitors": [
+      {"url": "https://example.com/rival", "platform": "import", "offer": {"price": "25.50", "currency": "EUR", "gtin": "036000291452", "variant": "Standard", "packUnits": 1, "available": true}}
+    ]
+  }]
+}

@@ -1,0 +1,85 @@
+{
+  "demo": true,
+  "complete": true,
+  "rows": [
+    {
+      "own": {
+        "sku": "FILTER-01",
+        "gtin": "00036000291452",
+        "mpn": "F-01",
+        "brand": "Sample",
+        "packUnits": 5,
+        "variant": "standard",
+        "available": true,
+        "currency": "EUR",
+        "url": "https://own.example.com/filter",
+        "price": "27.50"
+      },
+      "competitor": {
+        "sku": "FILTER-01",
+        "gtin": "00036000291452",
+        "mpn": "F-01",
+        "brand": "Sample",
+        "packUnits": 5,
+        "variant": "standard",
+        "available": true,
+        "currency": "EUR",
+        "url": "https://rival.example.com/filter",
+        "price": "25.50"
+      },
+      "confidence": 100,
+      "matchReason": "same_verified_gtin",
+      "gap": "2.00",
+      "gapPct": "7.84",
+      "marginPct": "54.55",
+      "marginAtRivalPct": "50.98",
+      "minPrice": "16.67",
+      "potentialProfitLoss": "200.00",
+      "reviewPrice": true
+    }
+  ],
+  "changes": [
+    {
+      "offerId": "921d3a0c9b0185d30680ece5d9ccbd59c40346b113b4509dfd0a5a27d051d0d8",
+      "url": "https://own.example.com/filter",
+      "previous": null,
+      "current": {
+        "price": "27.50",
+        "currency": "EUR",
+        "available": true
+      }
+    },
+    {
+      "offerId": "4dabf7b3b75d2d7851ef51d7151b674ce373f86979f73f0358a4998b3eb609d0",
+      "url": "https://rival.example.com/filter",
+      "previous": null,
+      "current": {
+        "price": "25.50",
+        "currency": "EUR",
+        "available": true
+      }
+    }
+  ],
+  "errors": [],
+  "state": {
+    "scope": "4e0a4f61b5ce6412ceb6240384d5ec4184addf73a7e19088ff3f02ee3ce58891",
+    "offers": {
+      "921d3a0c9b0185d30680ece5d9ccbd59c40346b113b4509dfd0a5a27d051d0d8": [
+        {
+          "price": "27.50",
+          "currency": "EUR",
+          "available": true,
+          "observedAt": "2026-12-12T12:39:19+00:00"
+        }
+      ],
+      "4dabf7b3b75d2d7851ef51d7151b674ce373f86979f73f0358a4998b3eb609d0": [
+        {
+          "price": "25.50",
+          "currency": "EUR",
+          "available": true,
+          "observedAt": "2026-12-12T12:39:19+00:00"
+        }
+      ]
+    }
+  }
+}
