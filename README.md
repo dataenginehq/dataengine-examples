@@ -1,5 +1,18 @@
 # DataEngine examples
 
+The CRM article is for reference only while its Actor is under maintenance. Do not start paid runs for that example.
+
+## Choose a worked example before spending credits
+
+| Question | Read on DEV | Check the result |
+| --- | --- | --- |
+| Did a smaller pack hide a cost increase? | [Compare two PDF price lists](https://dev.to/dataenginehq/turn-two-supplier-pdf-price-lists-into-actionable-margin-decisions-for-224-46dh) | [Inspect the extracted rows](monitor-and-extract/pdf-supplier-price-extractor/). Verify pack size and currency before matching SKUs. |
+| Which SKU should I renegotiate first? | [Rank the margin impact](https://dev.to/dataenginehq/your-supplier-raised-prices-which-skus-actually-lose-money-1i1d) | [Compare the saved audit reports](audits/). Multiply the change in unit cost by units sold at fixed volume. |
+| Can I safely replay a failed sync? | [Recover from HTTP 503 in n8n](https://dev.to/dataenginehq/save-the-checkpoint-after-the-write-in-an-n8n-document-sync-4f28) | Fail the second write. Check that the cursor stays put and replay produces one copy of the first document. |
+| How should a workflow handle invalid CRM rows? | [Follow the n8n branch example](https://dev.to/dataenginehq/a-quality-gate-between-your-scraper-and-your-crm-with-an-n8n-branch-17h3) | Check which records reach the CRM before connecting a live destination. |
+
+Use the saved files for a local review. If the sample fits, open the [DataEngine Actor catalog](https://apify.com/dataengine) and check the input requirements and current fees before starting a run.
+
 [Find a workflow for your use case](https://dataenginehq.github.io/resources/dataengine-workflows.html) and see the corresponding synthetic example, Store link and partner contact.
 
 Ready-to-run inputs for DataEngine's Apify Actors. Copy a JSON file into the Actor's input (JSON tab in Apify Console) or send it as the request body to the Apify API.
