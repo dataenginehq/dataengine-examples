@@ -2,10 +2,12 @@
 
 Turn text-based supplier price tables into reviewable SKU, pack and unit costs. Export eligible rows for Supplier Margin Impact.
 
+- [Open in Apify](https://apify.com/dataengine/pdf-supplier-price-extractor)
 - [Synthetic demo input](demo.json) and [saved JSON result](output.json)
 - [Importable n8n workflow](n8n.json)
 
-## Run the demo after publication
+## Run the demo
+
 
 ```bash
 curl --fail-with-body -X POST \
@@ -21,7 +23,7 @@ Wait for the returned run ID to reach SUCCEEDED. Read the OUTPUT record from its
 
 In Apify Console, turn off the demo and upload a ruled, text-based PDF. Inspect review rows before passing supplier-margin.json as supplierRows to Supplier Margin Impact alongside your catalog and previous quote. Use Restricted access for sensitive inputs.
 
-Publication is pending. The synthetic demo will have no delivery fee. Live pricing will be $0.12 per completed extraction with rows.
+The synthetic demo has no delivery fee. Live pricing is $0.12 per completed extraction with rows.
 
 ## Use from n8n
 

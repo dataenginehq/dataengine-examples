@@ -15,7 +15,7 @@ This repository contains documentation and example inputs only. It does not cont
 ## Monitor changes and prepare inputs
 
 - [Government Tender Intelligence](monitor-and-extract/government-tender-intelligence/) — synthetic demo, saved output and importable n8n workflow.
-- [PDF Supplier Price List Extractor preview](monitor-and-extract/pdf-supplier-price-extractor/) — synthetic sample and importable n8n workflow for the upcoming release.
+- [PDF Supplier Price List Extractor](monitor-and-extract/pdf-supplier-price-extractor/) — synthetic sample and importable n8n workflow for the upcoming release.
 - [RAG Knowledge Base Auto Sync](monitor-and-extract/rag-knowledge-base-sync/) — synthetic demo, saved output and importable n8n workflow.
 
 ## Dataset Quality Gate
