@@ -1,0 +1,7 @@
+﻿store,appId,change,reviewId,date,rating,version,language,territory,excerpt,categories
+apple,123456789,new,demo-10,2026-12-02T12:39:19+00:00,5,2.0,,USA,Works well.,[]
+apple,123456789,new,demo-9,2026-12-03T12:39:19+00:00,5,2.0,,USA,Works well.,[]
+apple,123456789,new,demo-8,2026-12-04T12:39:19+00:00,5,2.0,,USA,Works well.,[]
+apple,123456789,new,demo-3,2026-12-09T12:39:19+00:00,1,2.1,,USA,The app crashes.,"[""crash""]"
+apple,123456789,new,demo-2,2026-12-10T12:39:19+00:00,1,2.1,,USA,The app crashes.,"[""crash""]"
+apple,123456789,new,demo-1,2026-12-11T12:39:19+00:00,1,2.1,,USA,The app crashes.,"[""crash""]"

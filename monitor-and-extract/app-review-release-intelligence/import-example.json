@@ -1,0 +1,11 @@
+{
+  "demo": false,
+  "syntheticData": true,
+  "releaseDate": "2026-12-08",
+  "imports": [
+    {"store": "apple", "app": "123456789", "format": "json", "data": [
+      {"reviewId": "sample-apple", "date": "2026-12-05T09:00:00Z", "rating": 2, "text": "Synthetic crash report", "version": "1.0"}
+    ]},
+    {"store": "google", "app": "com.example.synthetic", "format": "csv", "data": "reviewId,date,rating,text,version\nsample-google,2026-12-10T09:00:00Z,1,Synthetic login issue,2.0\n"}
+  ]
+}

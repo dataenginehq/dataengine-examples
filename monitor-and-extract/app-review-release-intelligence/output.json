@@ -1,0 +1,235 @@
+{
+  "demo": true,
+  "complete": true,
+  "reviews": [
+    {
+      "store": "apple",
+      "appId": "123456789",
+      "change": "new",
+      "reviewId": "demo-10",
+      "date": "2026-12-02T12:39:19+00:00",
+      "rating": 5,
+      "version": "2.0",
+      "language": null,
+      "territory": "USA",
+      "excerpt": "Works well.",
+      "categories": []
+    },
+    {
+      "store": "apple",
+      "appId": "123456789",
+      "change": "new",
+      "reviewId": "demo-9",
+      "date": "2026-12-03T12:39:19+00:00",
+      "rating": 5,
+      "version": "2.0",
+      "language": null,
+      "territory": "USA",
+      "excerpt": "Works well.",
+      "categories": []
+    },
+    {
+      "store": "apple",
+      "appId": "123456789",
+      "change": "new",
+      "reviewId": "demo-8",
+      "date": "2026-12-04T12:39:19+00:00",
+      "rating": 5,
+      "version": "2.0",
+      "language": null,
+      "territory": "USA",
+      "excerpt": "Works well.",
+      "categories": []
+    },
+    {
+      "store": "apple",
+      "appId": "123456789",
+      "change": "new",
+      "reviewId": "demo-3",
+      "date": "2026-12-09T12:39:19+00:00",
+      "rating": 1,
+      "version": "2.1",
+      "language": null,
+      "territory": "USA",
+      "excerpt": "The app crashes.",
+      "categories": [
+        "crash"
+      ]
+    },
+    {
+      "store": "apple",
+      "appId": "123456789",
+      "change": "new",
+      "reviewId": "demo-2",
+      "date": "2026-12-10T12:39:19+00:00",
+      "rating": 1,
+      "version": "2.1",
+      "language": null,
+      "territory": "USA",
+      "excerpt": "The app crashes.",
+      "categories": [
+        "crash"
+      ]
+    },
+    {
+      "store": "apple",
+      "appId": "123456789",
+      "change": "new",
+      "reviewId": "demo-1",
+      "date": "2026-12-11T12:39:19+00:00",
+      "rating": 1,
+      "version": "2.1",
+      "language": null,
+      "territory": "USA",
+      "excerpt": "The app crashes.",
+      "categories": [
+        "crash"
+      ]
+    }
+  ],
+  "apps": [
+    {
+      "store": "apple",
+      "appId": "123456789",
+      "fetchComplete": true,
+      "countryApplied": false,
+      "languageApplied": false,
+      "total": {
+        "count": 6,
+        "negative": 3,
+        "negativePct": 50.0,
+        "averageRating": 3.0
+      },
+      "versions": {
+        "2.0": {
+          "count": 3,
+          "negative": 0,
+          "negativePct": 0.0,
+          "averageRating": 5.0
+        },
+        "2.1": {
+          "count": 3,
+          "negative": 3,
+          "negativePct": 100.0,
+          "averageRating": 1.0
+        }
+      },
+      "windowComparison": {
+        "releaseDate": null,
+        "daysPerWindow": 7,
+        "before": {
+          "count": 3,
+          "negative": 0,
+          "negativePct": 0.0,
+          "averageRating": 5.0
+        },
+        "after": {
+          "count": 3,
+          "negative": 3,
+          "negativePct": 100.0,
+          "averageRating": 1.0
+        },
+        "negativeDeltaPoints": 100.0,
+        "negativeSpike": true,
+        "interpretation": "Observed review samples; timing does not establish causation."
+      },
+      "developerTasks": [
+        {
+          "category": "crash",
+          "priority": "high",
+          "reviewCount": 3,
+          "repeated": true,
+          "action": "Triage crash reports",
+          "evidence": [
+            {
+              "reviewId": "demo-1",
+              "excerpt": "The app crashes."
+            },
+            {
+              "reviewId": "demo-2",
+              "excerpt": "The app crashes."
+            },
+            {
+              "reviewId": "demo-3",
+              "excerpt": "The app crashes."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "state": {
+    "scope": "24d7182fcf0c6b45d09bd12a776514a0ebefdd778bc07f23ed2f82009d028299",
+    "reviews": {
+      "57c23314f3718f6165d309fd142c4e266694e79a03ce820e4313f737d2d54991": {
+        "demo-10": {
+          "reviewId": "demo-10",
+          "date": "2026-12-02T12:39:19+00:00",
+          "rating": 5,
+          "version": "2.0",
+          "language": null,
+          "territory": "USA",
+          "excerpt": "Works well.",
+          "categories": []
+        },
+        "demo-9": {
+          "reviewId": "demo-9",
+          "date": "2026-12-03T12:39:19+00:00",
+          "rating": 5,
+          "version": "2.0",
+          "language": null,
+          "territory": "USA",
+          "excerpt": "Works well.",
+          "categories": []
+        },
+        "demo-8": {
+          "reviewId": "demo-8",
+          "date": "2026-12-04T12:39:19+00:00",
+          "rating": 5,
+          "version": "2.0",
+          "language": null,
+          "territory": "USA",
+          "excerpt": "Works well.",
+          "categories": []
+        },
+        "demo-3": {
+          "reviewId": "demo-3",
+          "date": "2026-12-09T12:39:19+00:00",
+          "rating": 1,
+          "version": "2.1",
+          "language": null,
+          "territory": "USA",
+          "excerpt": "The app crashes.",
+          "categories": [
+            "crash"
+          ]
+        },
+        "demo-2": {
+          "reviewId": "demo-2",
+          "date": "2026-12-10T12:39:19+00:00",
+          "rating": 1,
+          "version": "2.1",
+          "language": null,
+          "territory": "USA",
+          "excerpt": "The app crashes.",
+          "categories": [
+            "crash"
+          ]
+        },
+        "demo-1": {
+          "reviewId": "demo-1",
+          "date": "2026-12-11T12:39:19+00:00",
+          "rating": 1,
+          "version": "2.1",
+          "language": null,
+          "territory": "USA",
+          "excerpt": "The app crashes.",
+          "categories": [
+            "crash"
+          ]
+        }
+      }
+    }
+  }
+}
