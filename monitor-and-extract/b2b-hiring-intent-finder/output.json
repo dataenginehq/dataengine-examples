@@ -1,0 +1,80 @@
+{
+  "demo": true,
+  "complete": true,
+  "rows": [
+    {
+      "company": "Sample Commerce",
+      "website": "https://example.com",
+      "title": "n8n Automation Engineer",
+      "location": "Berlin, Germany",
+      "country": "DE",
+      "publishedAt": null,
+      "jobUrl": "https://job-boards.greenhouse.io/sample/jobs/1",
+      "provider": "greenhouse",
+      "technology": [
+        "n8n",
+        "RAG"
+      ],
+      "relevance": 100,
+      "signals": [
+        "n8n: matched n8n",
+        "RAG: matched RAG"
+      ],
+      "matchedKeywords": [],
+      "postingId": "7ca0323eaf1535be9421f4d6187fa97421f48c398cc947d0ff7f5b879dc7ed82",
+      "change": "new",
+      "observedAt": "2026-12-12T12:39:19+00:00"
+    }
+  ],
+  "boards": [
+    {
+      "company": "Sample Commerce",
+      "complete": true,
+      "returned": 1,
+      "scanned": 1
+    }
+  ],
+  "errors": [],
+  "state": {
+    "scope": "3f1beb3f8e159233dd0d443efdef93b32e8e1eeecf12c71787bcd0773292b6a7",
+    "boards": {
+      "19288e621fa28269859ac1e56a12c7e726bcb5fd239179b3187ad4b396a6ed3b": {
+        "identity": "greenhouse/sample",
+        "jobs": {
+          "7ca0323eaf1535be9421f4d6187fa97421f48c398cc947d0ff7f5b879dc7ed82": {
+            "row": {
+              "company": "Sample Commerce",
+              "website": "https://example.com",
+              "title": "n8n Automation Engineer",
+              "location": "Berlin, Germany",
+              "country": "DE",
+              "publishedAt": null,
+              "jobUrl": "https://job-boards.greenhouse.io/sample/jobs/1",
+              "provider": "greenhouse",
+              "technology": [
+                "n8n",
+                "RAG"
+              ],
+              "relevance": 100,
+              "signals": [
+                "n8n: matched n8n",
+                "RAG: matched RAG"
+              ],
+              "matchedKeywords": [],
+              "postingId": "7ca0323eaf1535be9421f4d6187fa97421f48c398cc947d0ff7f5b879dc7ed82"
+            },
+            "missing": 0,
+            "closed": false,
+            "history": [
+              {
+                "kind": "new",
+                "observedAt": "2026-12-12T12:39:19+00:00"
+              }
+            ]
+          }
+        }
+      }
+    }
+  },
+  "interpretation": "Hiring activity is a potential signal, not a confirmed request for contractors."
+}

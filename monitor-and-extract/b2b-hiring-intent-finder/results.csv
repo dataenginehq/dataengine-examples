@@ -1,0 +1,2 @@
+﻿company,website,title,location,country,publishedAt,jobUrl,provider,technology,relevance,signals,matchedKeywords,postingId,change,observedAt
+Sample Commerce,https://example.com,n8n Automation Engineer,"Berlin, Germany",DE,,https://job-boards.greenhouse.io/sample/jobs/1,greenhouse,"[""n8n"", ""RAG""]",100,"[""n8n: matched n8n"", ""RAG: matched RAG""]",[],7ca0323eaf1535be9421f4d6187fa97421f48c398cc947d0ff7f5b879dc7ed82,new,2026-12-12T12:39:19+00:00
