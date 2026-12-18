@@ -1,0 +1,73 @@
+{
+  "title": "Supplier Margin Impact",
+  "description": "Provide the source data for this audit. Leave sources unset to run the synthetic demo.",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "catalogCsv": {
+      "title": "Catalog CSV",
+      "type": "string",
+      "description": "SKU, currency, net_sell_price, units_sold, and current_unit_cost when a previous supplier quote is omitted. Optional supplier_sku.",
+      "editor": "textarea",
+      "maxLength": 4000000
+    },
+    "catalogRows": {
+      "title": "Catalog JSON",
+      "type": "array",
+      "description": "Catalog rows using the same fields as the CSV. Use one input format per source.",
+      "editor": "json",
+      "maxItems": 10000
+    },
+    "supplierCsv": {
+      "title": "New supplier CSV",
+      "type": "string",
+      "description": "sku,currency,pack_cost,pack_units. Optional extra_unit_cost.",
+      "editor": "textarea",
+      "maxLength": 4000000
+    },
+    "supplierRows": {
+      "title": "New supplier JSON",
+      "type": "array",
+      "description": "New quote rows using the same fields as the CSV.",
+      "editor": "json",
+      "maxItems": 10000
+    },
+    "previousSupplierCsv": {
+      "title": "Old supplier CSV",
+      "type": "string",
+      "description": "Optional. Supply the previous complete quote to compare landed costs and detect added or removed SKUs.",
+      "editor": "textarea",
+      "maxLength": 4000000
+    },
+    "previousSupplierRows": {
+      "title": "Old supplier JSON",
+      "type": "array",
+      "description": "Previous quote rows using the same fields as the CSV.",
+      "editor": "json",
+      "maxItems": 10000
+    },
+    "salesPeriodDays": {
+      "title": "Sales period days",
+      "description": "Number of days covered by the units_sold column.",
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 3650,
+      "default": 30
+    },
+    "marginFloorPercent": {
+      "title": "Minimum gross margin (%)",
+      "description": "Set the target margin for pricing guidance. At 100%, guidance is omitted.",
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 100,
+      "default": 20
+    },
+    "priceIncrement": {
+      "title": "Price increment",
+      "type": "string",
+      "description": "Minimum tick used to round up recommended net prices. Use one tick appropriate for the currencies in the audit.",
+      "editor": "textfield",
+      "default": "0.01"
+    }
+  }
+}

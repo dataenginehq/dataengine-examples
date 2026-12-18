@@ -1,0 +1,77 @@
+{
+  "catalogRows": [
+    {
+      "sku": "000101",
+      "currency": "EUR",
+      "net_sell_price": "2.80",
+      "units_sold": 300
+    },
+    {
+      "sku": "000102",
+      "currency": "EUR",
+      "net_sell_price": "29.00",
+      "units_sold": 40
+    },
+    {
+      "sku": "000103",
+      "currency": "EUR",
+      "net_sell_price": "5.50",
+      "units_sold": 120
+    },
+    {
+      "sku": "000104",
+      "currency": "EUR",
+      "net_sell_price": "2.40",
+      "units_sold": 500
+    }
+  ],
+  "supplierRows": [
+    {
+      "sku": "000101",
+      "currency": "EUR",
+      "pack_cost": "12.60",
+      "pack_units": 6
+    },
+    {
+      "sku": "000102",
+      "currency": "EUR",
+      "pack_cost": "19.80",
+      "pack_units": 1
+    },
+    {
+      "sku": "000103",
+      "currency": "EUR",
+      "pack_cost": "9.90",
+      "pack_units": 3
+    }
+  ],
+  "previousSupplierRows": [
+    {
+      "sku": "000101",
+      "currency": "EUR",
+      "pack_cost": "11.40",
+      "pack_units": 6
+    },
+    {
+      "sku": "000102",
+      "currency": "EUR",
+      "pack_cost": "19.80",
+      "pack_units": 1
+    },
+    {
+      "sku": "000103",
+      "currency": "EUR",
+      "pack_cost": "7.50",
+      "pack_units": 3
+    },
+    {
+      "sku": "000104",
+      "currency": "EUR",
+      "pack_cost": "12.00",
+      "pack_units": 10
+    }
+  ],
+  "salesPeriodDays": 30,
+  "marginFloorPercent": 30,
+  "priceIncrement": "0.05"
+}

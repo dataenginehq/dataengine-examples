@@ -28,11 +28,19 @@ This repository contains documentation and example inputs only. It does not cont
 ## Monitor changes and prepare inputs
 
 - [Government Tender Intelligence](monitor-and-extract/government-tender-intelligence/) — synthetic demo, saved output and importable n8n workflow.
-- [PDF Supplier Price List Extractor](monitor-and-extract/pdf-supplier-price-extractor/) — synthetic sample and importable n8n workflow for the upcoming release.
+- [PDF Supplier Price List Extractor](monitor-and-extract/pdf-supplier-price-extractor/) — synthetic sample, saved output and importable n8n workflow.
 - [RAG Knowledge Base Auto Sync](monitor-and-extract/rag-knowledge-base-sync/) — synthetic demo, saved output and importable n8n workflow.
 - [App Review & Release Intelligence](monitor-and-extract/app-review-release-intelligence/) — synthetic demo and importable n8n workflow.
 - [Competitor Price & Profit Monitor](monitor-and-extract/competitor-price-profit-monitor/) — synthetic demo and importable n8n workflow.
-- [B2B Hiring Intent Finder](monitor-and-extract/b2b-hiring-intent-finder/) — synthetic demo and importable n8n workflow.
+- [B2B Hiring Intent Finder](monitor-and-extract/b2b-hiring-intent-finder/) — synthetic demo, live input template with the exact company fields and focus categories, and importable n8n workflow.
+
+## End to end: supplier PDF to margin impact
+
+[PDF price list → Supplier Margin Impact](workflows/pdf-to-supplier-margin/) follows one synthetic supplier PDF through extraction, review and margin analysis with the same SKUs, and includes an offline checker (`verify.py`) that needs no Apify account.
+
+## Input reference
+
+[schemas/](schemas/) holds the input and output schema of each Actor, as published in its current build. For B2B Hiring Intent Finder, Competitor Price & Profit Monitor and App Review & Release Intelligence, `validation_schema.json` also lists the exact fields accepted inside each array item.
 
 ## Dataset Quality Gate
 

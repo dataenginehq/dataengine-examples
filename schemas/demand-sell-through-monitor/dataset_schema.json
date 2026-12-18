@@ -1,0 +1,68 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "type": "object",
+    "properties": {
+      "demo": {
+        "type": "boolean",
+        "title": "demo"
+      },
+      "audit_events_charged": {
+        "type": "integer",
+        "title": "audit events charged"
+      },
+      "report_json_key": {
+        "type": "string",
+        "title": "report json key"
+      },
+      "report_csv_key": {
+        "type": "string",
+        "title": "report csv key"
+      },
+      "granularity": {
+        "type": "string",
+        "title": "granularity"
+      },
+      "categories": {
+        "type": "integer",
+        "title": "categories"
+      },
+      "categories_compared": {
+        "type": "integer",
+        "title": "categories compared"
+      },
+      "priority_categories": {
+        "type": "integer",
+        "title": "priority categories"
+      },
+      "previous_window": {
+        "type": "array",
+        "title": "previous window"
+      },
+      "current_window": {
+        "type": "array",
+        "title": "current window"
+      }
+    }
+  },
+  "views": {
+    "overview": {
+      "title": "Audit",
+      "transformation": {
+        "fields": [
+          "demo",
+          "granularity",
+          "categories",
+          "categories_compared",
+          "priority_categories",
+          "audit_events_charged",
+          "report_json_key",
+          "report_csv_key"
+        ]
+      },
+      "display": {
+        "component": "table"
+      }
+    }
+  }
+}

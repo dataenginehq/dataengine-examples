@@ -1,0 +1,17 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Government Tender Intelligence | EU TED",
+  "description": "Use OUTPUT after the run succeeds.",
+  "properties": {
+    "OUTPUT": {
+      "type": "string",
+      "title": "JSON results and checkpoint",
+      "template": "{{links.apiDefaultKeyValueStoreUrl}}/records/OUTPUT"
+    },
+    "results_csv": {
+      "type": "string",
+      "title": "CSV results",
+      "template": "{{links.apiDefaultKeyValueStoreUrl}}/records/results.csv"
+    }
+  }
+}

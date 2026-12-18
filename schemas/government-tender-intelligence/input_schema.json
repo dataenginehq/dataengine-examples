@@ -1,0 +1,104 @@
+{
+  "title": "Government Tender Intelligence | EU TED",
+  "description": "Find EU public tenders on TED by country, CPV, budget and deadline. Get explained relevance scores and new or amended notices in JSON and CSV.",
+  "schemaVersion": 1,
+  "type": "object",
+  "properties": {
+    "demo": {
+      "type": "boolean",
+      "title": "Synthetic demo",
+      "description": "Enable the free, offline demo. Disable when providing live input.",
+      "prefill": true
+    },
+    "countries": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^(?!ARM$)[A-Z]{3}$"
+      },
+      "maxItems": 20,
+      "title": "Countries",
+      "description": "TED alpha-3 place-of-performance codes, e.g. DEU or FRA.",
+      "editor": "stringList"
+    },
+    "cpv": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[0-9]{8}$"
+      },
+      "maxItems": 20,
+      "title": "CPV codes",
+      "description": "Eight digits, without the check digit. TED classification hierarchy applies.",
+      "editor": "stringList"
+    },
+    "keywords": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[\\w][\\w .'-]{0,79}$"
+      },
+      "maxItems": 12,
+      "title": "Keywords",
+      "description": "Enter terms or phrases. Any term can match TED full text.",
+      "editor": "stringList"
+    },
+    "daysBack": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 90,
+      "title": "Lookback",
+      "description": "Publication window, default 14 days."
+    },
+    "maxPages": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 15,
+      "title": "Maximum API pages",
+      "description": "100 notices per page. Default 3."
+    },
+    "deadlineFrom": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$",
+      "title": "Earliest deadline",
+      "description": "Inclusive date in YYYY-MM-DD.",
+      "editor": "textfield"
+    },
+    "deadlineTo": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$",
+      "title": "Latest deadline",
+      "description": "Inclusive date in YYYY-MM-DD.",
+      "editor": "textfield"
+    },
+    "minBudget": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1e+20,
+      "title": "Minimum budget",
+      "description": "Inclusive estimated procedure value. Requires currency."
+    },
+    "maxBudget": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1e+20,
+      "title": "Maximum budget",
+      "description": "Inclusive estimated procedure value. Requires currency."
+    },
+    "currency": {
+      "type": "string",
+      "pattern": "^[A-Z]{3}$",
+      "title": "Budget currency",
+      "description": "Exact currency, e.g. EUR. No currency conversion.",
+      "editor": "textfield"
+    },
+    "state": {
+      "type": "object",
+      "title": "Previous checkpoint",
+      "description": "Use OUTPUT.state from an acknowledged previous run with the same settings.",
+      "editor": "json"
+    }
+  },
+  "required": [],
+  "additionalProperties": false
+}

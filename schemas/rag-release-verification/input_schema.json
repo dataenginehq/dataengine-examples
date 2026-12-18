@@ -1,0 +1,67 @@
+{
+  "title": "RAG Release Verification",
+  "description": "Provide the source data for this audit. Leave sources unset to run the synthetic demo.",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "queries": {
+      "title": "Expected sources",
+      "type": "array",
+      "description": "Array of {id, expected: [{documentId, version?}], judgmentsComplete?}.",
+      "editor": "json",
+      "maxItems": 1000
+    },
+    "current": {
+      "title": "Current retrieval",
+      "type": "array",
+      "description": "Array of {id, hits: [{documentId, version?}]}. Array order is retrieval rank.",
+      "editor": "json",
+      "maxItems": 1000
+    },
+    "baseline": {
+      "title": "Baseline retrieval",
+      "type": "array",
+      "description": "Optional previous release export using the same query IDs and judgments.",
+      "editor": "json",
+      "maxItems": 1000
+    },
+    "topK": {
+      "title": "Top K",
+      "description": "Observe the first K ranked slots per query.",
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 100,
+      "default": 5
+    },
+    "maxStaleHits": {
+      "title": "Maximum stale hits per query",
+      "description": "Missing or different required versions count as stale hits.",
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 100,
+      "default": 0
+    },
+    "minRecall": {
+      "title": "Minimum Recall@K",
+      "type": "number",
+      "description": "Applied to each query.",
+      "minimum": 0,
+      "maximum": 1,
+      "default": 1
+    },
+    "minPrecision": {
+      "title": "Minimum Precision@K",
+      "type": "number",
+      "description": "Optional threshold. Requires complete judgments.",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "minMRR": {
+      "title": "Minimum reciprocal rank",
+      "type": "number",
+      "description": "Optional per-query threshold. Requires complete judgments.",
+      "minimum": 0,
+      "maximum": 1
+    }
+  }
+}

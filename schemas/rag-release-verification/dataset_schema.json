@@ -1,0 +1,85 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "type": "object",
+    "properties": {
+      "demo": {
+        "type": "boolean",
+        "title": "demo"
+      },
+      "audit_events_charged": {
+        "type": "integer",
+        "title": "audit events charged"
+      },
+      "report_json_key": {
+        "type": "string",
+        "title": "report json key"
+      },
+      "report_csv_key": {
+        "type": "string",
+        "title": "report csv key"
+      },
+      "verdict": {
+        "type": "string",
+        "title": "verdict"
+      },
+      "queries": {
+        "type": "integer",
+        "title": "queries"
+      },
+      "failed_queries": {
+        "type": "integer",
+        "title": "failed queries"
+      },
+      "top_k": {
+        "type": "integer",
+        "title": "top k"
+      },
+      "recall_at_k": {
+        "type": [
+          "number",
+          "null"
+        ],
+        "title": "recall at k"
+      },
+      "precision_at_k": {
+        "type": [
+          "number",
+          "null"
+        ],
+        "title": "precision at k"
+      },
+      "mrr_at_k": {
+        "type": [
+          "number",
+          "null"
+        ],
+        "title": "mrr at k"
+      },
+      "regressed_queries": {
+        "type": "integer",
+        "title": "regressed queries"
+      }
+    }
+  },
+  "views": {
+    "overview": {
+      "title": "Audit",
+      "transformation": {
+        "fields": [
+          "demo",
+          "verdict",
+          "queries",
+          "failed_queries",
+          "top_k",
+          "audit_events_charged",
+          "report_json_key",
+          "report_csv_key"
+        ]
+      },
+      "display": {
+        "component": "table"
+      }
+    }
+  }
+}

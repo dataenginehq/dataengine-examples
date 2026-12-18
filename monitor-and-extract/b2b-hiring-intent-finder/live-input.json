@@ -1,0 +1,26 @@
+{
+  "demo": false,
+  "authorized": true,
+  "companies": [
+    {
+      "name": "Example Analytics",
+      "website": "https://example.com",
+      "provider": "greenhouse",
+      "board": "exampleanalytics"
+    },
+    {
+      "name": "Example Retail",
+      "website": "https://example.org",
+      "provider": "lever-eu",
+      "board": "exampleretail"
+    },
+    {
+      "name": "Example Software",
+      "website": "https://example.net",
+      "careerUrl": "https://example.net/careers"
+    }
+  ],
+  "countries": ["DE", "GB"],
+  "keywords": ["automation", "integration"],
+  "focus": ["AI Automation", "n8n", "RAG"]
+}

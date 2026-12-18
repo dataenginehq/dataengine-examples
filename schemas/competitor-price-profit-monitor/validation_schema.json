@@ -1,0 +1,355 @@
+{
+  "title": "Competitor Price & Profit Monitor",
+  "description": "Compare verified product equivalents on Shopify, WooCommerce and structured product pages. Track prices and protect target margins.",
+  "schemaVersion": 1,
+  "type": "object",
+  "properties": {
+    "demo": {
+      "type": "boolean",
+      "title": "Synthetic demo",
+      "description": "Enable the free, offline demo. Disable when providing live input.",
+      "prefill": true
+    },
+    "authorized": {
+      "type": "boolean",
+      "title": "Authorized sources",
+      "description": "Confirm your permission to retrieve and use these sources."
+    },
+    "products": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "own": {
+            "type": "object",
+            "properties": {
+              "url": {
+                "type": "string",
+                "maxLength": 2048,
+                "pattern": "^https://.+"
+              },
+              "platform": {
+                "enum": [
+                  "schema",
+                  "shopify",
+                  "woocommerce",
+                  "import"
+                ]
+              },
+              "variantId": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 180
+              },
+              "productId": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 9007199254740991
+              },
+              "packUnits": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 99999
+              },
+              "verifiedGtin": {
+                "type": "string",
+                "pattern": "^[0-9]{8,14}$"
+              },
+              "offer": {
+                "type": "object",
+                "properties": {
+                  "price": {
+                    "anyOf": [
+                      {
+                        "type": "number",
+                        "minimum": 0,
+                        "maximum": 1000000000000
+                      },
+                      {
+                        "type": "string",
+                        "pattern": "^[0-9]{1,12}(?:\\.[0-9]{1,6})?$"
+                      }
+                    ]
+                  },
+                  "currency": {
+                    "type": "string",
+                    "pattern": "^[A-Z]{3}$"
+                  },
+                  "available": {
+                    "type": [
+                      "boolean",
+                      "null"
+                    ]
+                  },
+                  "sku": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 180
+                  },
+                  "gtin": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 180
+                  },
+                  "mpn": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 180
+                  },
+                  "brand": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 180
+                  },
+                  "variant": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 180
+                  },
+                  "packUnits": {
+                    "type": "integer",
+                    "minimum": 1,
+                    "maximum": 99999
+                  }
+                },
+                "required": [
+                  "price",
+                  "currency"
+                ],
+                "additionalProperties": false
+              }
+            },
+            "required": [
+              "url"
+            ],
+            "additionalProperties": false
+          },
+          "competitors": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "url": {
+                  "type": "string",
+                  "maxLength": 2048,
+                  "pattern": "^https://.+"
+                },
+                "platform": {
+                  "enum": [
+                    "schema",
+                    "shopify",
+                    "woocommerce",
+                    "import"
+                  ]
+                },
+                "variantId": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 180
+                },
+                "productId": {
+                  "type": "integer",
+                  "minimum": 1,
+                  "maximum": 9007199254740991
+                },
+                "packUnits": {
+                  "type": "integer",
+                  "minimum": 1,
+                  "maximum": 99999
+                },
+                "verifiedGtin": {
+                  "type": "string",
+                  "pattern": "^[0-9]{8,14}$"
+                },
+                "offer": {
+                  "type": "object",
+                  "properties": {
+                    "price": {
+                      "anyOf": [
+                        {
+                          "type": "number",
+                          "minimum": 0,
+                          "maximum": 1000000000000
+                        },
+                        {
+                          "type": "string",
+                          "pattern": "^[0-9]{1,12}(?:\\.[0-9]{1,6})?$"
+                        }
+                      ]
+                    },
+                    "currency": {
+                      "type": "string",
+                      "pattern": "^[A-Z]{3}$"
+                    },
+                    "available": {
+                      "type": [
+                        "boolean",
+                        "null"
+                      ]
+                    },
+                    "sku": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 180
+                    },
+                    "gtin": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 180
+                    },
+                    "mpn": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 180
+                    },
+                    "brand": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 180
+                    },
+                    "variant": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 180
+                    },
+                    "packUnits": {
+                      "type": "integer",
+                      "minimum": 1,
+                      "maximum": 99999
+                    }
+                  },
+                  "required": [
+                    "price",
+                    "currency"
+                  ],
+                  "additionalProperties": false
+                }
+              },
+              "required": [
+                "url"
+              ],
+              "additionalProperties": false
+            },
+            "maxItems": 5,
+            "minItems": 1
+          },
+          "unitCost": {
+            "anyOf": [
+              {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1000000000000
+              },
+              {
+                "type": "string",
+                "pattern": "^[0-9]{1,12}(?:\\.[0-9]{1,6})?$"
+              }
+            ]
+          },
+          "costCurrency": {
+            "type": "string",
+            "pattern": "^[A-Z]{3}$"
+          },
+          "supplierSku": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 180
+          },
+          "unitsSold": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 10000000
+          }
+        },
+        "required": [
+          "own",
+          "competitors"
+        ],
+        "additionalProperties": false
+      },
+      "maxItems": 12,
+      "title": "Product comparisons",
+      "description": "Provide own and competitor offers from authorized stores or imported data.",
+      "editor": "json"
+    },
+    "supplierRows": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "sku": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 180
+          },
+          "currency": {
+            "type": "string",
+            "pattern": "^[A-Z]{3}$"
+          },
+          "pack_cost": {
+            "anyOf": [
+              {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1000000000000
+              },
+              {
+                "type": "string",
+                "pattern": "^[0-9]{1,12}(?:\\.[0-9]{1,6})?$"
+              }
+            ]
+          },
+          "pack_units": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 99999
+          },
+          "extra_unit_cost": {
+            "anyOf": [
+              {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1000000000000
+              },
+              {
+                "type": "string",
+                "pattern": "^[0-9]{1,12}(?:\\.[0-9]{1,6})?$"
+              }
+            ]
+          }
+        },
+        "required": [
+          "sku",
+          "currency",
+          "pack_cost",
+          "pack_units"
+        ],
+        "additionalProperties": false
+      },
+      "maxItems": 1000,
+      "title": "Supplier quote",
+      "description": "Rows from PDF Supplier Price List Extractor or Supplier Margin Impact.",
+      "editor": "json"
+    },
+    "pricesExcludeTax": {
+      "type": "boolean",
+      "title": "Prices exclude tax",
+      "description": "Confirm that the compared prices are net before calculating margins."
+    },
+    "targetMarginPct": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 99,
+      "title": "Target margin percent",
+      "description": "Default 25. Applies when a compatible cost is provided."
+    },
+    "state": {
+      "type": "object",
+      "title": "Previous checkpoint",
+      "description": "Use OUTPUT.state from an acknowledged previous run with the same settings.",
+      "editor": "json"
+    }
+  },
+  "required": [],
+  "additionalProperties": false
+}

@@ -1,0 +1,50 @@
+{
+  "title": "RAG Knowledge Base Auto Sync | Website Diffs",
+  "description": "Sync authorized websites and sitemaps to Markdown chunks. Export incremental upserts, confirmed deletes and version manifests for RAG and n8n.",
+  "schemaVersion": 1,
+  "type": "object",
+  "properties": {
+    "demo": {
+      "type": "boolean",
+      "title": "Synthetic demo",
+      "description": "Enable the free, offline demo. Disable when providing live input.",
+      "prefill": true
+    },
+    "websiteUrl": {
+      "type": "string",
+      "maxLength": 2048,
+      "pattern": "^https://.+",
+      "title": "Website entry point",
+      "description": "Authorized public HTTPS site or documentation path.",
+      "editor": "textfield"
+    },
+    "sitemapUrl": {
+      "type": "string",
+      "maxLength": 2048,
+      "pattern": "^https://.+",
+      "title": "Sitemap URL",
+      "description": "Optional HTTPS XML sitemap. Use the same host as the website.",
+      "editor": "textfield"
+    },
+    "authorized": {
+      "type": "boolean",
+      "title": "Authorized to fetch",
+      "description": "Confirm you have permission to fetch and reuse the content."
+    },
+    "maxPages": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 100,
+      "title": "Maximum pages",
+      "description": "Default 25. A partial scan cannot confirm deletions."
+    },
+    "state": {
+      "type": "object",
+      "title": "Previous checkpoint",
+      "description": "Use OUTPUT.state from an acknowledged previous run with the same settings.",
+      "editor": "json"
+    }
+  },
+  "required": [],
+  "additionalProperties": false
+}

@@ -1,0 +1,26 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Audit output",
+  "properties": {
+    "manifest": {
+      "type": "string",
+      "title": "Audit manifest",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    },
+    "summary": {
+      "type": "string",
+      "title": "Summary JSON",
+      "template": "{{links.apiDefaultKeyValueStoreUrl}}/records/OUTPUT"
+    },
+    "json": {
+      "type": "string",
+      "title": "Detailed JSON",
+      "template": "{{links.apiDefaultKeyValueStoreUrl}}/records/REPORT.json"
+    },
+    "csv": {
+      "type": "string",
+      "title": "Detailed CSV",
+      "template": "{{links.apiDefaultKeyValueStoreUrl}}/records/REPORT.csv"
+    }
+  }
+}

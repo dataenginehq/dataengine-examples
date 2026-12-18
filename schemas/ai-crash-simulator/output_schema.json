@@ -1,0 +1,36 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "DataEngine analysis output",
+  "properties": {
+    "overview": {
+      "type": "string",
+      "title": "Run overview",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    },
+    "json": {
+      "type": "string",
+      "title": "JSON report",
+      "template": "{{links.apiDefaultKeyValueStoreUrl}}/records/report.json"
+    },
+    "csv": {
+      "type": "string",
+      "title": "CSV report",
+      "template": "{{links.apiDefaultKeyValueStoreUrl}}/records/report.csv"
+    },
+    "html": {
+      "type": "string",
+      "title": "HTML report",
+      "template": "{{links.apiDefaultKeyValueStoreUrl}}/records/report.html"
+    },
+    "billing": {
+      "type": "string",
+      "title": "Billing record (tier and charge)",
+      "template": "{{links.apiDefaultKeyValueStoreUrl}}/records/BILLING"
+    },
+    "error": {
+      "type": "string",
+      "title": "Input or budget error (failed requests)",
+      "template": "{{links.apiDefaultKeyValueStoreUrl}}/records/ERROR"
+    }
+  }
+}

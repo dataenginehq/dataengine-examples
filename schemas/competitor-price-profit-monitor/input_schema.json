@@ -1,0 +1,53 @@
+{
+  "title": "Competitor Price & Profit Monitor",
+  "description": "Compare verified product equivalents on Shopify, WooCommerce and structured product pages. Track prices and protect target margins.",
+  "schemaVersion": 1,
+  "type": "object",
+  "properties": {
+    "demo": {
+      "type": "boolean",
+      "title": "Synthetic demo",
+      "description": "Enable the free, offline demo. Disable when providing live input.",
+      "prefill": true
+    },
+    "authorized": {
+      "type": "boolean",
+      "title": "Authorized sources",
+      "description": "Confirm your permission to retrieve and use these sources."
+    },
+    "products": {
+      "type": "array",
+      "maxItems": 12,
+      "title": "Product comparisons",
+      "description": "Provide own and competitor offers from authorized stores or imported data.",
+      "editor": "json"
+    },
+    "supplierRows": {
+      "type": "array",
+      "maxItems": 1000,
+      "title": "Supplier quote",
+      "description": "Rows from PDF Supplier Price List Extractor or Supplier Margin Impact.",
+      "editor": "json"
+    },
+    "pricesExcludeTax": {
+      "type": "boolean",
+      "title": "Prices exclude tax",
+      "description": "Confirm that the compared prices are net before calculating margins."
+    },
+    "targetMarginPct": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 99,
+      "title": "Target margin percent",
+      "description": "Default 25. Applies when a compatible cost is provided."
+    },
+    "state": {
+      "type": "object",
+      "title": "Previous checkpoint",
+      "description": "Use OUTPUT.state from an acknowledged previous run with the same settings.",
+      "editor": "json"
+    }
+  },
+  "required": [],
+  "additionalProperties": false
+}

@@ -1,0 +1,115 @@
+{
+  "title": "B2B Hiring Intent Finder",
+  "description": "Track authorized Greenhouse, Lever and Ashby job boards. See new or closed roles and technology signals backed by source links.",
+  "schemaVersion": 1,
+  "type": "object",
+  "properties": {
+    "demo": {
+      "type": "boolean",
+      "title": "Synthetic demo",
+      "description": "Enable the free, offline demo. Disable when providing live input.",
+      "prefill": true
+    },
+    "authorized": {
+      "type": "boolean",
+      "title": "Authorized sources",
+      "description": "Confirm your permission to retrieve and use these sources."
+    },
+    "companies": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 180
+          },
+          "website": {
+            "type": "string",
+            "maxLength": 2048,
+            "pattern": "^https://.+"
+          },
+          "careerUrl": {
+            "type": "string",
+            "maxLength": 2048,
+            "pattern": "^https://.+"
+          },
+          "provider": {
+            "enum": [
+              "greenhouse",
+              "greenhouse-eu",
+              "lever",
+              "lever-eu",
+              "ashby"
+            ]
+          },
+          "board": {
+            "type": "string",
+            "pattern": "^(?!\\.{1,2}$)[A-Za-z0-9_.-]{1,100}$"
+          }
+        },
+        "required": [
+          "name",
+          "website"
+        ],
+        "additionalProperties": false
+      },
+      "maxItems": 8,
+      "title": "Companies and ATS boards",
+      "description": "Provide an official company website and a board slug or an authorized careers page.",
+      "editor": "json"
+    },
+    "countries": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[A-Z]{2}$"
+      },
+      "maxItems": 32,
+      "title": "Countries",
+      "description": "Optional ISO alpha-2 filter. Unknown countries are omitted when a filter is set.",
+      "editor": "stringList"
+    },
+    "keywords": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 2,
+        "maxLength": 64
+      },
+      "maxItems": 12,
+      "title": "Keywords",
+      "description": "Any keyword may match the title or source description.",
+      "editor": "stringList"
+    },
+    "focus": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "AI Automation",
+          "n8n",
+          "RAG",
+          "Python Backend",
+          "React / Next.js",
+          "E-commerce",
+          "Data Engineering",
+          "DevOps",
+          "CRM integrations"
+        ]
+      },
+      "maxItems": 9,
+      "title": "Technology focus",
+      "description": "Choose your specializations from the documented categories.",
+      "editor": "json"
+    },
+    "state": {
+      "type": "object",
+      "title": "Previous checkpoint",
+      "description": "Use OUTPUT.state from an acknowledged previous run with the same settings.",
+      "editor": "json"
+    }
+  },
+  "required": [],
+  "additionalProperties": false
+}

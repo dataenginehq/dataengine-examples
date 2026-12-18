@@ -1,0 +1,32 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "PDF Supplier Price List Extractor | SKU & Pack Costs",
+  "description": "Use OUTPUT after the run succeeds.",
+  "properties": {
+    "OUTPUT": {
+      "type": "string",
+      "title": "JSON rows and review notes",
+      "template": "{{links.apiDefaultKeyValueStoreUrl}}/records/OUTPUT"
+    },
+    "results_csv": {
+      "type": "string",
+      "title": "CSV results",
+      "template": "{{links.apiDefaultKeyValueStoreUrl}}/records/results.csv"
+    },
+    "results_xlsx": {
+      "type": "string",
+      "title": "Excel workbook",
+      "template": "{{links.apiDefaultKeyValueStoreUrl}}/records/results.xlsx"
+    },
+    "supplier_margin_json": {
+      "type": "string",
+      "title": "Supplier Margin Impact rows",
+      "template": "{{links.apiDefaultKeyValueStoreUrl}}/records/supplier-margin.json"
+    },
+    "supplier_margin_csv": {
+      "type": "string",
+      "title": "Supplier Margin Impact CSV",
+      "template": "{{links.apiDefaultKeyValueStoreUrl}}/records/supplier-margin.csv"
+    }
+  }
+}

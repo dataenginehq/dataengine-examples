@@ -1,0 +1,79 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 1412 >>
+stream
+BT /F1 14 Tf 50 760 Td (Sample Supplier - Price list Q1 2027 (synthetic)) Tj ET
+BT /F1 9 Tf 50 742 Td (SYNTHETIC DEMO DATA - fictional supplier, not a real quote) Tj ET
+0.6 w
+50 720 m 545 720 l S
+50 698 m 545 698 l S
+50 676 m 545 676 l S
+50 654 m 545 654 l S
+50 632 m 545 632 l S
+50 610 m 545 610 l S
+50 720 m 50 610 l S
+130 720 m 130 610 l S
+300 720 m 300 610 l S
+390 720 m 390 610 l S
+470 720 m 470 610 l S
+545 720 m 545 610 l S
+BT /F2 10 Tf 55 705 Td (SKU) Tj ET
+BT /F2 10 Tf 135 705 Td (Description) Tj ET
+BT /F2 10 Tf 305 705 Td (Pack price) Tj ET
+BT /F2 10 Tf 395 705 Td (Pack qty) Tj ET
+BT /F2 10 Tf 475 705 Td (Currency) Tj ET
+BT /F1 10 Tf 55 683 Td (000101) Tj ET
+BT /F1 10 Tf 135 683 Td (Filter cartridge 10in) Tj ET
+BT /F1 10 Tf 305 683 Td (12.60) Tj ET
+BT /F1 10 Tf 395 683 Td (6) Tj ET
+BT /F1 10 Tf 475 683 Td (EUR) Tj ET
+BT /F1 10 Tf 55 661 Td (000102) Tj ET
+BT /F1 10 Tf 135 661 Td (Valve seal kit) Tj ET
+BT /F1 10 Tf 305 661 Td (19.80) Tj ET
+BT /F1 10 Tf 395 661 Td (1) Tj ET
+BT /F1 10 Tf 475 661 Td (EUR) Tj ET
+BT /F1 10 Tf 55 639 Td (000103) Tj ET
+BT /F1 10 Tf 135 639 Td (Gasket set) Tj ET
+BT /F1 10 Tf 305 639 Td (9.90) Tj ET
+BT /F1 10 Tf 395 639 Td (3) Tj ET
+BT /F1 10 Tf 475 639 Td (EUR) Tj ET
+BT /F1 10 Tf 55 617 Td (000104) Tj ET
+BT /F1 10 Tf 135 617 Td (O-ring assortment) Tj ET
+BT /F1 10 Tf 305 617 Td (1,250) Tj ET
+BT /F1 10 Tf 395 617 Td (10) Tj ET
+BT /F1 10 Tf 475 617 Td (EUR) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+7 0 obj
+<< /Title (Synthetic supplier price list) /Producer (DataEngine examples) >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000001715 00000 n 
+0000001812 00000 n 
+0000001914 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R /Info 7 0 R >>
+startxref
+2006
+%%EOF

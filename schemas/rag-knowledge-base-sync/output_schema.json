@@ -1,0 +1,17 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "RAG Knowledge Base Auto Sync | Website Diffs",
+  "description": "Use OUTPUT after the run succeeds.",
+  "properties": {
+    "OUTPUT": {
+      "type": "string",
+      "title": "Site manifest and checkpoint",
+      "template": "{{links.apiDefaultKeyValueStoreUrl}}/records/OUTPUT"
+    },
+    "operations_json": {
+      "type": "string",
+      "title": "Chunk upserts and deletes",
+      "template": "{{links.apiDefaultKeyValueStoreUrl}}/records/operations.json"
+    }
+  }
+}

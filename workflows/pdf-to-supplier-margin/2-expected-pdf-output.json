@@ -1,0 +1,99 @@
+{
+  "_note": "EXPECTED output, derived from the extractor source and its PDF library (pdfplumber 0.11.11). Not produced by an Actor run. Synthetic data.",
+  "rows": [
+    {
+      "sku": "000101",
+      "name": "Filter cartridge 10in",
+      "price": "12.60",
+      "currency": "EUR",
+      "priceBasis": "pack",
+      "pack_units": 6,
+      "pack_cost": "12.60",
+      "unit_cost": "2.1",
+      "issues": [],
+      "page": 1,
+      "table": 1,
+      "sourceRow": 2,
+      "sourceCells": [
+        "000101",
+        "Filter cartridge 10in",
+        "12.60",
+        "6",
+        "EUR"
+      ],
+      "status": "accepted"
+    },
+    {
+      "sku": "000102",
+      "name": "Valve seal kit",
+      "price": "19.80",
+      "currency": "EUR",
+      "priceBasis": "pack",
+      "pack_units": 1,
+      "pack_cost": "19.80",
+      "unit_cost": "19.8",
+      "issues": [],
+      "page": 1,
+      "table": 1,
+      "sourceRow": 3,
+      "sourceCells": [
+        "000102",
+        "Valve seal kit",
+        "19.80",
+        "1",
+        "EUR"
+      ],
+      "status": "accepted"
+    },
+    {
+      "sku": "000103",
+      "name": "Gasket set",
+      "price": "9.90",
+      "currency": "EUR",
+      "priceBasis": "pack",
+      "pack_units": 3,
+      "pack_cost": "9.90",
+      "unit_cost": "3.3",
+      "issues": [],
+      "page": 1,
+      "table": 1,
+      "sourceRow": 4,
+      "sourceCells": [
+        "000103",
+        "Gasket set",
+        "9.90",
+        "3",
+        "EUR"
+      ],
+      "status": "accepted"
+    },
+    {
+      "sku": "000104",
+      "name": "O-ring assortment",
+      "price": null,
+      "currency": "EUR",
+      "priceBasis": "pack",
+      "pack_units": 10,
+      "pack_cost": null,
+      "unit_cost": null,
+      "issues": [
+        "missing_or_ambiguous_price"
+      ],
+      "page": 1,
+      "table": 1,
+      "sourceRow": 5,
+      "sourceCells": [
+        "000104",
+        "O-ring assortment",
+        "1,250",
+        "10",
+        "EUR"
+      ],
+      "status": "review"
+    }
+  ],
+  "pageNotes": [],
+  "demo": false,
+  "accepted": 3,
+  "review": 1
+}

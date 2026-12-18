@@ -1,0 +1,95 @@
+{
+  "_note": "EXPECTED output computed offline with the documented Supplier Margin Impact formulas. Not produced by an Actor run. Synthetic data.",
+  "summary": {
+    "demo": false,
+    "sales_period_days": 30,
+    "margin_floor_percent": 30,
+    "catalog_unique_skus": 4,
+    "supplier_unique_skus": 3,
+    "supplier_sku_presence_checked": true,
+    "supplier_change_counts": {
+      "present_in_both": 3,
+      "removed": 1
+    },
+    "status_counts": {
+      "matched": 3,
+      "no_supplier_match": 1
+    },
+    "gross_profit_impact_by_currency": {
+      "EUR": {
+        "net": "-156.000000",
+        "loss": "156.000000",
+        "gain": "0.000000"
+      }
+    }
+  },
+  "rows": [
+    {
+      "sku": "000103",
+      "supplier_sku": "000103",
+      "currency": "EUR",
+      "supplier_change": "present_in_both",
+      "status": "matched",
+      "flags": "cost_increased",
+      "units_sold": 120,
+      "net_sell_price": "5.500000",
+      "current_unit_cost": "2.500000",
+      "new_unit_cost": "3.300000",
+      "old_margin_percent": "54.5455",
+      "new_margin_percent": "40.0000",
+      "gross_profit_delta": "-96.000000",
+      "loss_at_prior_volume": "96.000000",
+      "unit_cost_delta": "0.800000",
+      "old_gross_profit": "360.000000",
+      "new_gross_profit": "264.000000",
+      "recommended_net_price": "5.500000"
+    },
+    {
+      "sku": "000101",
+      "supplier_sku": "000101",
+      "currency": "EUR",
+      "supplier_change": "present_in_both",
+      "status": "matched",
+      "flags": "cost_increased,below_margin_floor",
+      "units_sold": 300,
+      "net_sell_price": "2.800000",
+      "current_unit_cost": "1.900000",
+      "new_unit_cost": "2.100000",
+      "old_margin_percent": "32.1429",
+      "new_margin_percent": "25.0000",
+      "gross_profit_delta": "-60.000000",
+      "loss_at_prior_volume": "60.000000",
+      "unit_cost_delta": "0.200000",
+      "old_gross_profit": "270.000000",
+      "new_gross_profit": "210.000000",
+      "recommended_net_price": "3.000000"
+    },
+    {
+      "sku": "000102",
+      "supplier_sku": "000102",
+      "currency": "EUR",
+      "supplier_change": "present_in_both",
+      "status": "matched",
+      "flags": "",
+      "units_sold": 40,
+      "net_sell_price": "29.000000",
+      "current_unit_cost": "19.800000",
+      "new_unit_cost": "19.800000",
+      "old_margin_percent": "31.7241",
+      "new_margin_percent": "31.7241",
+      "gross_profit_delta": "0.000000",
+      "loss_at_prior_volume": "0.000000",
+      "unit_cost_delta": "0.000000",
+      "old_gross_profit": "368.000000",
+      "new_gross_profit": "368.000000",
+      "recommended_net_price": "29.000000"
+    },
+    {
+      "sku": "000104",
+      "supplier_sku": "000104",
+      "currency": "EUR",
+      "supplier_change": "removed",
+      "status": "no_supplier_match"
+    }
+  ]
+}

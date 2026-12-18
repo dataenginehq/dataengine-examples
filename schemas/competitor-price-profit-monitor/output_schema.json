@@ -1,0 +1,17 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Competitor Price & Profit Monitor",
+  "description": "Use OUTPUT after the run succeeds.",
+  "properties": {
+    "OUTPUT": {
+      "type": "string",
+      "title": "Comparison, history and checkpoint",
+      "template": "{{links.apiDefaultKeyValueStoreUrl}}/records/OUTPUT"
+    },
+    "results_csv": {
+      "type": "string",
+      "title": "Comparisons CSV",
+      "template": "{{links.apiDefaultKeyValueStoreUrl}}/records/results.csv"
+    }
+  }
+}

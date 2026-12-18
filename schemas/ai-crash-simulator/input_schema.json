@@ -1,0 +1,146 @@
+{
+  "title": "DataEngine analysis request",
+  "description": "Paste one exported n8n workflow (JSON). Optionally choose fault scenarios and your own per-call prices. Nothing in the workflow is executed: no HTTP calls, no AI calls, no code.",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "workflow": {
+      "title": "n8n workflow",
+      "description": "The workflow export from n8n (Workflow menu → Download, or copy all nodes). It must contain the nodes array and connections object. Remove credentials, tokens, and customer data before uploading.",
+      "type": "object",
+      "editor": "json",
+      "prefill": {
+        "name": "Synthetic write reliability demo",
+        "nodes": [
+          {
+            "name": "Start",
+            "type": "n8n-nodes-base.webhook",
+            "parameters": {}
+          },
+          {
+            "name": "Write",
+            "type": "n8n-nodes-base.httpRequest",
+            "typeVersion": 4.2,
+            "retryOnFail": true,
+            "maxTries": 3,
+            "waitBetweenTries": 1000,
+            "parameters": {
+              "method": "POST",
+              "url": "https://example.invalid/orders",
+              "options": {
+                "timeout": 10000
+              }
+            }
+          },
+          {
+            "name": "Repeat write",
+            "type": "n8n-nodes-base.httpRequest",
+            "typeVersion": 4.2,
+            "parameters": {
+              "method": "POST",
+              "url": "https://example.invalid/orders",
+              "options": {
+                "timeout": 10000
+              }
+            }
+          }
+        ],
+        "connections": {
+          "Start": {
+            "main": [
+              [
+                {
+                  "node": "Write",
+                  "type": "main",
+                  "index": 0
+                }
+              ]
+            ]
+          },
+          "Write": {
+            "main": [
+              [
+                {
+                  "node": "Repeat write",
+                  "type": "main",
+                  "index": 0
+                }
+              ]
+            ]
+          }
+        },
+        "settings": {
+          "executionTimeout": 20
+        }
+      }
+    },
+    "scenarios": {
+      "title": "Fault scenarios",
+      "description": "Optional. Omit for tier defaults: Basic baseline/http_503/api_timeout/repeated_webhook (4), Advanced first 16 default scenarios, Professional up to 32 including entry baselines and all faults. [] means static analysis only. Explicit scenarios must fit the selected tier.",
+      "type": "array",
+      "editor": "json",
+      "maxItems": 32,
+      "prefill": [
+        {
+          "fault": "baseline"
+        },
+        {
+          "fault": "http_503",
+          "target": "n2"
+        },
+        {
+          "fault": "api_timeout",
+          "target": "n2"
+        },
+        {
+          "fault": "repeated_webhook"
+        }
+      ]
+    },
+    "pricing": {
+      "title": "Your API prices (USD)",
+      "description": "Optional. usd_per_attempt maps node refs to your price per call; budget_usd is the per-scenario budget to check against. Estimates are only as accurate as these prices.",
+      "type": "object",
+      "editor": "json",
+      "prefill": {
+        "usd_per_attempt": {
+          "n2": "0.02",
+          "n3": "0.02"
+        },
+        "budget_usd": "0.05"
+      }
+    },
+    "max_steps": {
+      "title": "Visit limit",
+      "description": "Maximum node visits per scenario (default 150).",
+      "type": "integer",
+      "editor": "number",
+      "minimum": 1,
+      "maximum": 600
+    },
+    "max_depth": {
+      "title": "Depth limit",
+      "description": "Maximum node visits on a single path (default 40).",
+      "type": "integer",
+      "editor": "number",
+      "minimum": 1,
+      "maximum": 100
+    },
+    "tier": {
+      "title": "Report tier",
+      "type": "string",
+      "enum": [
+        "basic",
+        "advanced",
+        "professional"
+      ],
+      "default": "basic",
+      "description": "Explicit selection. Basic: 20 nodes / 4 scenarios ($0.25 list). Advanced: 100 / 16 ($0.99). Professional: 500 / 32 ($2.99). Effective Apify event price and existing discounts apply; no automatic upgrade.",
+      "editor": "select"
+    }
+  },
+  "required": [
+    "workflow"
+  ],
+  "additionalProperties": false
+}

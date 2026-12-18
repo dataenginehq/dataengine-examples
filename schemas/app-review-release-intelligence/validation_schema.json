@@ -1,0 +1,173 @@
+{
+  "title": "App Review & Release Intelligence",
+  "description": "Import review JSON or CSV, compare apps and releases, and turn repeated complaints into evidence for developers.",
+  "schemaVersion": 1,
+  "type": "object",
+  "properties": {
+    "demo": {
+      "type": "boolean",
+      "title": "Synthetic demo",
+      "description": "Enable the free, offline demo. Disable when providing live input.",
+      "prefill": true
+    },
+    "imports": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "store": {
+            "enum": [
+              "apple",
+              "google"
+            ]
+          },
+          "app": {
+            "type": "string",
+            "minLength": 3,
+            "maxLength": 300
+          },
+          "format": {
+            "enum": [
+              "json",
+              "csv",
+              "appStoreConnect",
+              "googlePlay"
+            ]
+          },
+          "data": {
+            "anyOf": [
+              {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 1000000
+              },
+              {
+                "type": "array",
+                "items": {
+                  "type": "object"
+                },
+                "maxItems": 400,
+                "minItems": 1
+              },
+              {
+                "type": "object",
+                "required": [
+                  "data"
+                ],
+                "properties": {
+                  "data": {
+                    "type": "array",
+                    "items": {
+                      "type": "object"
+                    },
+                    "maxItems": 400,
+                    "minItems": 1
+                  }
+                }
+              }
+            ]
+          }
+        },
+        "required": [
+          "store",
+          "app",
+          "format",
+          "data"
+        ],
+        "additionalProperties": false
+      },
+      "maxItems": 4,
+      "title": "Review imports",
+      "description": "One JSON or CSV batch per app. No store credentials needed.",
+      "editor": "json"
+    },
+    "syntheticData": {
+      "type": "boolean",
+      "title": "Synthetic test data",
+      "description": "Label imports that contain synthetic reviews."
+    },
+    "apps": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "store": {
+            "enum": [
+              "apple",
+              "google"
+            ]
+          },
+          "app": {
+            "type": "string",
+            "minLength": 3,
+            "maxLength": 300
+          },
+          "country": {
+            "type": "string",
+            "pattern": "^[A-Z]{3}$"
+          },
+          "language": {
+            "type": "string",
+            "pattern": "^[a-z]{2}$"
+          },
+          "appleVersionId": {
+            "type": "string",
+            "pattern": "^[0-9a-fA-F-]{36}$"
+          },
+          "versionLabel": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 180
+          }
+        },
+        "required": [
+          "store",
+          "app"
+        ],
+        "additionalProperties": false
+      },
+      "maxItems": 4,
+      "title": "Apps and stores",
+      "description": "Add authorized Apple or Google apps by store URL or app ID. Apple country uses alpha-3 codes.",
+      "editor": "json"
+    },
+    "appleCredentials": {
+      "type": "string",
+      "maxLength": 12000,
+      "title": "Apple API credentials",
+      "description": "JSON containing issuerId, keyId and privateKey, or an accessToken.",
+      "editor": "textarea",
+      "isSecret": true
+    },
+    "googleCredentials": {
+      "type": "string",
+      "maxLength": 12000,
+      "title": "Google API credentials",
+      "description": "Service account JSON, or JSON with a short-lived accessToken.",
+      "editor": "textarea",
+      "isSecret": true
+    },
+    "periodDays": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 14,
+      "title": "Days per period",
+      "description": "The default comparison is seven days per period."
+    },
+    "releaseDate": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$",
+      "title": "Release date in UTC",
+      "description": "When omitted, compare the two most recent rolling periods.",
+      "editor": "textfield"
+    },
+    "state": {
+      "type": "object",
+      "title": "Previous checkpoint",
+      "description": "Use OUTPUT.state from an acknowledged previous run with the same settings.",
+      "editor": "json"
+    }
+  },
+  "required": [],
+  "additionalProperties": false
+}

@@ -1,0 +1,72 @@
+{
+  "title": "PDF Supplier Price List Extractor | SKU & Pack Costs",
+  "description": "Extract SKU, currency, pack and unit costs from supplier price-list PDFs. Review ambiguous rows and export CSV, JSON and XLSX for procurement.",
+  "schemaVersion": 1,
+  "type": "object",
+  "properties": {
+    "demo": {
+      "type": "boolean",
+      "title": "Synthetic demo",
+      "description": "Enable the free, offline demo. Disable when providing live input.",
+      "prefill": true
+    },
+    "pdfFile": {
+      "type": "string",
+      "maxLength": 2048,
+      "pattern": "^https://.+",
+      "title": "PDF upload or HTTPS URL",
+      "description": "Upload a PDF or provide its authorized direct HTTPS URL (8 MiB).",
+      "editor": "fileupload"
+    },
+    "pdfBase64": {
+      "type": "string",
+      "maxLength": 11184812,
+      "title": "PDF bytes as Base64",
+      "description": "Use the API for direct Base64 upload, especially for confidential inputs.",
+      "editor": "textarea"
+    },
+    "numberFormat": {
+      "type": "string",
+      "enum": [
+        "auto",
+        "dot",
+        "comma"
+      ],
+      "enumTitles": [
+        "Automatic",
+        "Decimal point",
+        "Decimal comma"
+      ],
+      "title": "Number format",
+      "description": "Automatic flags ambiguous number formats.",
+      "editor": "select"
+    },
+    "priceBasis": {
+      "type": "string",
+      "enum": [
+        "unknown",
+        "pack",
+        "unit"
+      ],
+      "title": "Generic price column",
+      "description": "Set only if you know whether a generic Price column means pack or unit cost.",
+      "editor": "select"
+    },
+    "currency": {
+      "type": "string",
+      "pattern": "^[A-Z]{3}$",
+      "title": "Fallback currency",
+      "description": "Provide only when the price list implies a known currency.",
+      "editor": "textfield"
+    },
+    "maxPages": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 100,
+      "title": "Maximum pages",
+      "description": "Default 60. Oversized documents are rejected."
+    }
+  },
+  "required": [],
+  "additionalProperties": false
+}

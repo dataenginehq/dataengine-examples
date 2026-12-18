@@ -1,0 +1,64 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "type": "object",
+    "properties": {
+      "demo": {
+        "type": "boolean",
+        "title": "demo"
+      },
+      "audit_events_charged": {
+        "type": "integer",
+        "title": "audit events charged"
+      },
+      "report_json_key": {
+        "type": "string",
+        "title": "report json key"
+      },
+      "report_csv_key": {
+        "type": "string",
+        "title": "report csv key"
+      },
+      "catalog_unique_skus": {
+        "type": "integer",
+        "title": "catalog unique skus"
+      },
+      "supplier_unique_skus": {
+        "type": "integer",
+        "title": "supplier unique skus"
+      },
+      "status_counts": {
+        "type": "object",
+        "title": "status counts"
+      },
+      "gross_profit_impact_by_currency": {
+        "type": "object",
+        "title": "gross profit impact by currency"
+      },
+      "supplier_sku_presence_checked": {
+        "type": "boolean",
+        "title": "supplier sku presence checked"
+      }
+    }
+  },
+  "views": {
+    "overview": {
+      "title": "Audit",
+      "transformation": {
+        "fields": [
+          "demo",
+          "catalog_unique_skus",
+          "supplier_unique_skus",
+          "status_counts",
+          "gross_profit_impact_by_currency",
+          "audit_events_charged",
+          "report_json_key",
+          "report_csv_key"
+        ]
+      },
+      "display": {
+        "component": "table"
+      }
+    }
+  }
+}

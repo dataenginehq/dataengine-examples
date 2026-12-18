@@ -1,0 +1,69 @@
+{
+  "title": "Demand vs Sell-through Monitor",
+  "description": "Provide the source data for this audit. Leave sources unset to run the synthetic demo.",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "trendCsv": {
+      "title": "Interest CSV",
+      "type": "string",
+      "description": "Single Google Trends Week or Month export, or category,period,interest,scale_id rows.",
+      "editor": "textarea",
+      "maxLength": 4000000
+    },
+    "salesCsv": {
+      "title": "Sales CSV",
+      "type": "string",
+      "description": "category,period,units_sold. Supply one aggregate per category and matching period.",
+      "editor": "textarea",
+      "maxLength": 4000000
+    },
+    "granularity": {
+      "title": "Period granularity",
+      "type": "string",
+      "description": "Both sources must share period boundaries.",
+      "enum": [
+        "week",
+        "month"
+      ],
+      "editor": "select",
+      "default": "week"
+    },
+    "periodsPerWindow": {
+      "title": "Periods per window",
+      "description": "Number of adjacent weeks or months used in each window.",
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 26,
+      "default": 1
+    },
+    "categoryMap": {
+      "title": "Category mapping",
+      "type": "object",
+      "description": "Optional mapping from interest series headers to sales category names.",
+      "editor": "json"
+    },
+    "endPeriod": {
+      "title": "Latest period",
+      "type": "string",
+      "description": "Optional latest period start to include. Use an ISO date.",
+      "editor": "textfield"
+    },
+    "minInterestGrowthPct": {
+      "title": "Minimum interest growth (%)",
+      "description": "Minimum relative increase for the priority list.",
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 100000,
+      "default": 10
+    },
+    "minGapPctPoints": {
+      "title": "Minimum gap (percentage points)",
+      "description": "Minimum lead of interest growth over sales growth.",
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 100000,
+      "default": 15
+    }
+  }
+}
